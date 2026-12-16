@@ -58,14 +58,21 @@ Only menu entries have `ids`. The compiler uses them to apply one translation to
 
 ## Working with a translation
 
+Two rules matter most, especially for menus:
+
+- **Follow Apple's macOS conventions.** Check TextEdit for standard menus, Pages for Find and Replace, and Finder for file operations. Use the [macOS localization glossary](https://applelocalization.com/macos) to look up the same action in your language. Match Apple's capitalization, punctuation and spacing for that control.
+- **Use consistent terminology across MarkEdit.** Check menu titles against toolbar labels, settings, tooltips and alerts. Keep the same term for a feature, but adapt its grammar: `Update` is an action, `Updates` is a category and `Updating…` is a status.
+
 **Using an AI agent?** Have it read [AGENTS.md](AGENTS.md) before translating. A request like “Add German localization” should be enough to produce a complete translation, review it in context, and run the local checks.
 
 1. Read the [reference comments](#reading-the-reference) before translating. For example, `1 tab` refers to indentation, not a document tab. If two uses really need different wording, report the conflict in MarkEdit instead of inventing a second key.
-2. Edit only the target language file. Preserve the order of the reference and keep one translation per line. For standard commands such as **Open Recent** or **Minimize**, check the wording in a macOS app using the target language.
-3. Check related labels and menu titles together. `Bold` and `Format > Bold` usually need the same term. `Edit > Font > Bigger` and `View > Zoom In` are different actions. Quick Search placeholders are complete phrases, not fragments.
+2. Edit only the target language file. Preserve the order of the reference and keep one translation per line. Quick Search placeholders are complete phrases, not fragments.
+3. Review each menu as a whole. Keep related commands in pairs, such as `Bigger` and `Smaller`, and distinguish different actions such as `Edit > Font > Bigger`, `View > Zoom In` and `Window > Zoom`.
 4. [Validate and build the pack](#local-checks), then review the diff and try it in MarkEdit. A successful check verifies structure, not linguistic quality.
 
 ### Reviewing the interface
+
+If text is cut off, try a shorter, natural translation. If that would change the meaning, keep the clear wording and report the layout issue with a screenshot and the menu path or control name.
 
 - **Menus and toolbars:** Open the control to see what it does. For example, `Toggle List` opens a menu for bullets, numbering and tasks, so the French toolbar label is `Listes`, not `Liste à puces`. Check for identical titles on different commands in the same menu. Preserve ellipses and shortcut symbols.
 - **Settings:** Try all four system fonts. The picker shows the name and size in the selected typeface, so a name that fits in the menu can still be cut off in the field. Check long options and radio groups on every tab.
