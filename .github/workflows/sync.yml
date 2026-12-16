@@ -1,0 +1,73 @@
+name: Sync English reference
+
+on:
+  schedule:
+    - cron: '17 3 * * 1'
+  workflow_dispatch:
+
+concurrency: sync-reference
+
+env:
+  SYNC_BRANCH: automation/sync-reference
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    permissions:
+      pull-requests: read
+    outputs:
+      open_pr_count: ${{ steps.lookup.outputs.count }}
+    steps:
+      - name: Check for an open reference PR
+        id: lookup
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          count=$(gh api --method GET "repos/$GITHUB_REPOSITORY/pulls" \
+            -f state=open -f "head=$GITHUB_REPOSITORY_OWNER:$SYNC_BRANCH" -F per_page=1 --jq 'length')
+          echo "count=$count" >> "$GITHUB_OUTPUT"
+          if [ "$count" != 0 ]; then
+            echo "Skipping sync to preserve translator commits on $SYNC_BRANCH."
+          fi
+
+  sync:
+    needs: check
+    if: needs.check.outputs.open_pr_count == '0'
+    runs-on: macos-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          path: localizations
+          ref: main
+          persist-credentials: false
+      - uses: actions/checkout@v5
+        with:
+          repository: MarkEdit-app/MarkEdit
+          ref: main
+          path: MarkEdit
+          persist-credentials: false
+          sparse-checkout: |
+            MarkEdit.xcodeproj
+            MarkEditMac/Base.lproj
+            MarkEditMac/mul.lproj
+            MarkEditMac/Sources
+      - name: Extract translatable strings
+        working-directory: localizations
+        run: xcrun swift scripts/sync.swift ../MarkEdit
+      - uses: peter-evans/create-pull-request@v8
+        with:
+          path: localizations
+          base: main
+          branch: ${{ env.SYNC_BRANCH }}
+          delete-branch: true
+          add-paths: reference.json
+          commit-message: Sync English reference from MarkEdit
+          title: Sync English reference from MarkEdit
+          body: |
+            Updates the English reference from MarkEdit's main branch.
+            Review changed contexts, migrate renamed keys, and remove obsolete translations before merging.
+            Further syncs will wait until this pull request is merged or closed.

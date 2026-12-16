@@ -1,0 +1,92 @@
+# MarkEdit Localizations
+
+Community translations for [MarkEdit](https://github.com/MarkEdit-app/MarkEdit). Language packs require **MarkEdit v1.39.0+**.
+
+## Using a language pack
+
+Double-click a `.markeditlang` file and choose **Install and Relaunch**. Installing a new pack replaces the previous one.
+
+To remove the pack, choose **MarkEdit → Restore Default Language…** and confirm **Restore and Relaunch**. This command uses your preferred built-in language, even when the rest of the app uses a different language.
+
+To report a translation problem, include the language, where you saw the text, what it says, and what you expected. For layout problems, a screenshot helps.
+
+## Translation contract
+
+Use one UTF-8 JSON file per language in [translations/](translations/). The filename supplies the language identifier, for example `fr.json`, `pt-BR.json`, or `zh-Hant.json`. Use hyphens, not underscores.
+
+```json
+{
+  "labels": {
+    "%d of %d": "%1$d sur %2$d",
+    "Bold": "Gras"
+  },
+  "menu": {
+    "File > Open Recent": "Ouvrir un élément récent",
+    "Format > Bold": "Gras"
+  }
+}
+```
+
+- **`labels`** maps exact English strings to translations. Look up each key in [reference.json](reference.json) for the developer's comments. A shared key has one translation for all its uses.
+- **`menu`** maps English menu paths to translated titles. Translate only the last component, never the path. `File > Open Recent` names both a command and its submenu; the compiler supplies both AppKit IDs. `[Update]` stands for the menu whose title changes with update status.
+- Both objects are required. Partial translations are welcome: omit missing entries instead of copying English or using empty strings. MarkEdit falls back to a built-in language. Translate at least one entry.
+- Do not change keys, invent new ones, or add metadata. Case, punctuation and whitespace matter. The reference lists only the strings MarkEdit accepts. Some prompts, including installation and language recovery, intentionally use built-in translations.
+
+## Working with a translation
+
+1. Read the relevant entries in [reference.json](reference.json) before editing. For example, `1 tab` refers to indentation, not a document tab. `Normal` describes both line spacing and toolbar mode. If two uses really need different wording, report the conflict in MarkEdit instead of inventing a second key.
+2. Edit only the target language file. Preserve the order of the reference and keep one translation per line. For standard commands such as **Open Recent** or **Minimize**, check the wording in a macOS app using the target language.
+3. Check related labels and menu titles together. `Bold` and `Format > Bold` usually need the same term. `Edit > Font > Bigger` and `View > Zoom In` are different actions. Quick Search placeholders are complete phrases, not fragments.
+4. [Validate and build the pack](#local-checks), then review the diff and try it in MarkEdit. A successful check verifies structure, not linguistic quality.
+
+### Reviewing the interface
+
+- **Menus and toolbars:** Open the control to see what it does. For example, `Toggle List` opens a menu for bullets, numbering and tasks, so the French toolbar label is `Listes`, not `Liste à puces`. Check for identical titles on different commands in the same menu. Preserve ellipses and shortcut symbols.
+- **Settings:** Try all four system fonts. The picker shows the name and size in the selected typeface, so a name that fits in the menu can still be cut off in the field. Check long options and radio groups on every tab.
+- **Extensions:** Narrow the window with an installed extension that has an update. The update, reveal and uninstall buttons share space with its name and version. Shorten labels that crowd out this information, not every phrase that's longer than English.
+- **Search and alerts:** Try each Quick Search filter and Find and Replace. Check a real match count, filename, extension name and version number. Natural wrapping in alerts is fine; clipped text or an unclear action isn't.
+
+### Values inserted at runtime
+
+Keep `%d` for integers and `%@` for text. Preserve argument types, counts and order. If the sentence requires reordering, number **every** argument starting at 1. For example, `JavaScript evaluation failed at line %d, column %d: %@` can become `%3$@ (%1$d, %2$d)`. Never mix numbered and unnumbered placeholders.
+
+| Context | Meaning of the arguments |
+| --- | --- |
+| `%d of %d` | Current search match, then total matches, e.g. `2 of 5` |
+| Bookmark and version counts | Bookmark position or number of file versions to delete |
+| App and extension updates | Product version, minimum required version, or extension name as indicated in the English text |
+| `Downloading%@` | Animated dots supplied by MarkEdit. Do not add your own ellipsis. Keep the arrow and spacing in titles beginning with `↑  `. |
+| Export and scripting errors | Preserve the distinction between a file type, a filename extension, a document name and an error message. The app inserts the values, not the surrounding punctuation. |
+
+`title`, `Column` and `Item` become editable Markdown, not UI labels. For instance `Column` appears in `| Column 1 | Column 2 |`. Use a single line without braces or backslashes. Avoid brackets in the link title and pipes in table cells. Preserve shortcuts such as `⌘` and `⇧⌘O`, and keep `MarkEdit` unchanged.
+
+## Local checks
+
+From the repository root, with Python 3.9 or later and no extra packages:
+
+```sh
+python3 scripts/pack.py translations/fr.json
+python3 -m unittest discover -s scripts
+```
+
+The first command checks the source and prints coverage without saving a pack. It rejects unknown or duplicate keys, blank values, mismatched arguments and unsafe snippets. It also checks every menu path in the reference for malformed or duplicate storyboard IDs, even for partial translations. Values over 8 KiB and packs over 1 MiB produce review warnings, not app limits.
+
+To build a language pack from the [French translation](translations/fr.json):
+
+```sh
+python3 scripts/pack.py translations/fr.json -o French.markeditlang
+```
+
+The binary property list contains `version` (integer `1`), `language`, `labels` and `menu`. The compiler converts menu paths to storyboard IDs. Generated packs are not committed.
+
+## Updating the reference
+
+The [sync workflow](.github/workflows/sync.yml) runs weekly and on demand. It proposes changes from MarkEdit's `main` branch in a pull request that updates only `reference.json`. While that PR is open, scheduled and manual runs skip the sync so contributors can commit translation updates on the same branch. After merge or closure, the next run checks for new changes.
+
+GitHub Actions needs permission to create pull requests. To reproduce a sync on macOS with Xcode and a sibling MarkEdit checkout:
+
+```sh
+xcrun swift scripts/sync.swift ../MarkEdit
+```
+
+The script reads the **Export Language Pack Keys** input list, extracts Swift strings and their comments with `xcstringstool`, and matches eligible English menu titles to the storyboard. Review changed meanings and paths, migrate renamed keys, and remove obsolete entries. Don't edit `reference.json` by hand.

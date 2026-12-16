@@ -1,0 +1,67 @@
+import json
+import plistlib
+import unittest
+
+from pack import compile_pack, unique_keys
+
+
+class PackTests(unittest.TestCase):
+    reference = {
+        "labels": {
+            "Bold": [], "title": [], "Item": [], "Column": [],
+            "JavaScript evaluation failed at line %d, column %d: %@": [],
+        },
+        "menu": {"File > Open Recent": ["item.title", "submenu.title"]},
+    }
+
+    def test_partial_pack_expands_menu_paths(self):
+        source = {"labels": {"Bold": "Gras"}, "menu": {"File > Open Recent": "Ouvrir un élément récent"}}
+        data = compile_pack("fr-CA", source, self.reference)
+        pack = plistlib.loads(data, fmt=plistlib.FMT_BINARY)
+
+        self.assertEqual(pack["language"], "fr-CA")
+        self.assertEqual(pack["labels"], source["labels"])
+        self.assertEqual(pack["menu"], {
+            "item.title": "Ouvrir un élément récent",
+            "submenu.title": "Ouvrir un élément récent",
+        })
+
+    def test_duplicate_menu_ids(self):
+        source = {"labels": {}, "menu": {"File": "Fichier", "Window": "Fenêtre"}}
+        for menu in (
+            {"File": ["a.title"], "Window": ["a.title"]},
+            {"File": ["a.title", "a.title"], "Window": ["b.title"]},
+        ):
+            with self.subTest(menu=menu), self.assertRaisesRegex(ValueError, "duplicate menu ID"):
+                compile_pack("fr", source, {"labels": {}, "menu": menu})
+
+    def test_partial_translation_still_checks_untranslated_menu_paths(self):
+        source = {"labels": {"Bold": "Gras"}, "menu": {}}
+        for ids in ([], "item.title", [None], [".title"], ["item.action"], ["item.title\n"]):
+            reference = {"labels": {"Bold": []}, "menu": {"File": ids}}
+            with self.subTest(ids=ids), self.assertRaisesRegex(ValueError, "menu ID"):
+                compile_pack("fr", source, reference)
+
+    def test_format_arguments(self):
+        key = "JavaScript evaluation failed at line %d, column %d: %@"
+        source = {"labels": {key: "%3$@ (%1$d, %2$d)"}, "menu": {}}
+        compile_pack("fr", source, self.reference)
+        for value in ("%d %d", "%d %d %d", "%3$@ %1$d %1$d", "%@ %d %d", "%1$d %2$d %@"):
+            with self.subTest(value=value), self.assertRaisesRegex(ValueError, "expected"):
+                compile_pack("fr", {"labels": {key: value}, "menu": {}}, self.reference)
+
+    def test_invalid_snippets(self):
+        for key, value in [("title", "a]"), ("Item", "a|b"), ("Column", "a\nb"), ("Item", "#{1}")]:
+            with self.subTest(value=value), self.assertRaisesRegex(ValueError, "delimiter"):
+                compile_pack("fr", {"labels": {key: value}, "menu": {}}, self.reference)
+
+    def test_invalid_sources(self):
+        for labels in ({}, {"Bold": " "}, {"Bold": 42}, {"Restore Default Language": "Override"}):
+            with self.subTest(labels=labels), self.assertRaises(ValueError):
+                compile_pack("fr", {"labels": labels, "menu": {}}, self.reference)
+        with self.assertRaisesRegex(ValueError, "duplicate"):
+            json.loads('{"Bold": "a", "Bold": "b"}', object_pairs_hook=unique_keys)
+
+
+if __name__ == "__main__":
+    unittest.main()
