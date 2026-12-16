@@ -4,7 +4,9 @@ Community translations for [MarkEdit](https://github.com/MarkEdit-app/MarkEdit).
 
 ## Using a language pack
 
-Double-click a `.markeditlang` file and choose **Install and Relaunch**. Installing a new pack replaces the previous one.
+[Download a language pack](https://markedit-app.github.io/localizations/), double-click the `.markeditlang` file, and choose **Install and Relaunch**. Installing a pack replaces the previous one. To update a translation, download and install it again.
+
+Packs marked **Partial translation** use MarkEdit's built-in languages for missing strings.
 
 To remove the pack, choose **MarkEdit → Restore Default Language…** and confirm **Restore and Relaunch**. This command uses your preferred built-in language, even when the rest of the app uses a different language.
 
@@ -102,6 +104,20 @@ python3 scripts/pack.py translations/fr.json -o French.markeditlang
 ```
 
 The binary property list contains `version` (integer `1`), `language`, `labels` and `menu`. The compiler converts menu paths to storyboard IDs. Generated packs are not committed.
+
+## Publishing
+
+Every push to `main` runs the [validation and publishing workflow](.github/workflows/validate.yml). It tests the compiler, builds all translations, and deploys the directory and packs together to GitHub Pages. Pull requests run the same checks and build without deploying. A failed build leaves the previous site live.
+
+Each translation has a stable URL based on its filename, such as [fr.markeditlang](https://markedit-app.github.io/localizations/fr.markeditlang). The date on the directory is the last commit that changed that translation. Adding or removing a translation updates the directory automatically.
+
+To preview the directory from a Git checkout, use Node.js 22 or later in addition to Python. No packages are required.
+
+```sh
+node scripts/build.mjs
+```
+
+Open `site/index.html` in a browser. Only `site/` is deployed, and it stays out of Git. In the repository's **Settings → Pages**, select **GitHub Actions** as the source.
 
 ## Updating the reference
 

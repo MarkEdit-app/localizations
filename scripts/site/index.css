@@ -1,0 +1,144 @@
+:root {
+  color-scheme: light dark;
+  --background: #fff;
+  --text: #1f2328;
+  --muted: #59636e;
+  --line: #d1d9e0;
+  --accent: #0969da;
+  --button: #0969da;
+  --subtle: #f6f8fa;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0d1117;
+    --text: #e6edf3;
+    --muted: #9da7b3;
+    --line: #30363d;
+    --accent: #58a6ff;
+    --button: #1568cf;
+    --subtle: #161b22;
+  }
+}
+
+body {
+  max-width: 752px;
+  margin: 0 auto;
+  padding: 0 24px;
+  background: var(--background);
+  color: var(--text);
+  font: 16px/1.55 -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+}
+
+.symbols { position: absolute; }
+
+a {
+  color: var(--accent);
+  text-underline-offset: 3px;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+header, nav, .brand, li, .download, footer {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+header, footer {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 24px 0;
+  font-size: 14px;
+}
+
+header { border-bottom: 1px solid var(--line); }
+footer { border-top: 1px solid var(--line); }
+
+header a, footer a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+nav a:hover, footer a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.brand {
+  gap: 10px;
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+main { margin: 44px 0; }
+
+h1, h2 {
+  margin: 0;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+h1 { font-size: 34px; }
+h2 { font-size: 20px; }
+p { margin: 8px 0 0; color: var(--muted); }
+strong { color: var(--text); font-weight: 600; }
+
+ul {
+  list-style: none;
+  margin: 28px 0 36px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+
+li {
+  padding: 20px 24px;
+  justify-content: space-between;
+}
+
+li + li { border-top: 1px solid var(--line); }
+.language { overflow-wrap: anywhere; }
+.details { margin-top: 5px; color: var(--muted); font-size: 14px; }
+
+code {
+  background: var(--subtle);
+  padding: 2px 6px;
+  border-radius: 5px;
+  font: 0.9em ui-monospace, monospace;
+}
+
+h2 code {
+  margin-left: 4px;
+  color: var(--muted);
+  font-size: 13px;
+  vertical-align: middle;
+}
+
+.download {
+  justify-content: center;
+  gap: 7px;
+  background: var(--button);
+  color: white;
+  border-radius: 99px;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 9px 18px;
+  text-decoration: none;
+}
+
+.download:hover { filter: brightness(0.92); }
+section p { font-size: 15px; }
+
+@media (max-width: 520px) {
+  body { padding: 0 18px; }
+  header, nav, footer { gap: 12px; }
+  main { margin: 32px 0; }
+  h1 { font-size: 29px; }
+  li { flex-direction: column; align-items: stretch; gap: 14px; padding: 18px; }
+  .download { padding: 11px 18px; }
+}

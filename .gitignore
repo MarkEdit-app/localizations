@@ -1,3 +1,4 @@
 __pycache__/
 *.markeditlang
+/site/
 .DS_Store
