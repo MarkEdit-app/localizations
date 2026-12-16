@@ -28,7 +28,6 @@ function buildLanguage(source) {
   const size = Math.ceil(statSync(`site/${filename}`).size / 1024);
 
   const details = [
-    englishName !== nativeName ? englishName : '',
     partial ? 'Partial translation' : '',
     updated ? `Updated <time datetime="${updated}">${dateFormat.format(new Date(updated))}</time>` : '',
     `${size} KB`,
@@ -37,16 +36,25 @@ function buildLanguage(source) {
   return {
     englishName,
     filename,
-    html: `<li id="${tag}">
-        <div class="language">
-          <h2><bdi lang="${tag}">${nativeName}</bdi> <code>${tag}</code></h2>
-          <div class="details">${details}</div>
+    html: `<article class="card" id="${tag}">
+        <h2>
+          <svg class="icon-name" width="18" height="18" aria-hidden="true"><use href="#globe-icon"/></svg>
+          <a class="permalink" href="#${tag}"><bdi lang="${tag}">${nativeName}</bdi></a>
+          <span class="tag">${tag}</span>
+        </h2>
+        ${englishName !== nativeName ? `<p class="desc">${englishName}</p>` : ''}
+        <p class="meta">${details}</p>
+        <div class="actions">
+          <a class="btn" href="./${filename}" download aria-label="Download ${englishName}">
+            <svg width="13" height="13" aria-hidden="true"><use href="#download-icon"/></svg>
+            Download
+          </a>
+          <a class="btn" href="https://github.com/MarkEdit-app/localizations/blob/main/${path}" aria-label="Source for ${englishName}">
+            <svg width="13" height="13" aria-hidden="true"><use href="#link-icon"/></svg>
+            Source
+          </a>
         </div>
-        <a class="download" href="./${filename}" download aria-label="Download ${englishName}">
-          <svg width="16" height="16" aria-hidden="true"><use href="#download-icon"/></svg>
-          Download
-        </a>
-      </li>`,
+      </article>`,
   };
 }
 

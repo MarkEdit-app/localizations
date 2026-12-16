@@ -11,33 +11,46 @@
 </head>
 <body>
   <svg width="0" height="0" aria-hidden="true" class="symbols">
+    <symbol id="globe-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5">
+      <circle cx="10" cy="10" r="8.5"/>
+      <ellipse cx="10" cy="10" rx="3.75" ry="8.5"/>
+      <path d="M2 7h16M2 13h16"/>
+    </symbol>
     <symbol id="download-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
       <path d="M8 1.5v8M4.5 6.5 8 10l3.5-3.5M1.5 10.5V13A1.5 1.5 0 0 0 3 14.5h10a1.5 1.5 0 0 0 1.5-1.5v-2.5"/>
     </symbol>
+    <symbol id="link-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M6.5 3.5H4a1.5 1.5 0 0 0-1.5 1.5v7A1.5 1.5 0 0 0 4 13.5h7a1.5 1.5 0 0 0 1.5-1.5V9.5M9.5 2.5h4v4M13.5 2.5 7 9"/>
+    </symbol>
   </svg>
   <header>
-    <a class="brand" href="https://github.com/MarkEdit-app/MarkEdit">
-      <img src="./icon.png" alt="" width="40" height="40">MarkEdit
-    </a>
-    <nav aria-label="Resources">
-      <a href="https://markedit-app.github.io/extensions/">Extensions</a>
-      <a href="https://github.com/MarkEdit-app/localizations">GitHub</a>
-    </nav>
+    <div class="header-top">
+      <h1><img class="logo" src="./icon.png" alt="" width="40" height="40">MarkEdit Language Packs</h1>
+      <nav class="header-actions" aria-label="Resources">
+        <a class="btn" href="https://markedit-app.github.io/extensions/">Extensions</a>
+        <a class="btn submit" href="https://github.com/MarkEdit-app/localizations#working-with-a-translation">Contribute</a>
+      </nav>
+    </div>
+    <p>Community translations for <a href="https://github.com/MarkEdit-app/MarkEdit">MarkEdit</a> (v1.39.0+).</p>
   </header>
   <main>
-    <h1>Language Packs</h1>
-    <p>Community translations for MarkEdit on macOS. Requires version 1.39.0 or later.</p>
-    <ul aria-label="Available languages">
+    <aside class="alert">
+      <p class="alert-title">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <circle cx="8" cy="8" r="7.25"/>
+          <path d="M7 7.5h1V11m-1 0h2M8 4.5v.25" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        Note
+      </p>
+      <p>Double-click the downloaded <code>.markeditlang</code> file and choose <strong>Install and Relaunch</strong>. Installing a pack replaces the current one. To update it, download and install it again. To remove it, choose <strong>Restore Default Language…</strong> from the <strong>MarkEdit</strong> menu.</p>
+    </aside>
+    <div class="grid">
       {{LANGUAGES}}
-    </ul>
-    <section>
-      <h2>Installation</h2>
-      <p>Double-click the downloaded <code>.markeditlang</code> file and choose <strong>Install and Relaunch</strong>. Installing a pack replaces the current one. To update it, download and install it again.</p>
-      <p>To remove a pack, choose <strong>Restore Default Language…</strong> from the <strong>MarkEdit</strong> menu.</p>
-    </section>
+    </div>
   </main>
   <footer>
-    <a href="https://github.com/MarkEdit-app/localizations#working-with-a-translation">Contribute a translation</a>
+    Generated from <a href="https://github.com/MarkEdit-app/localizations">localizations</a>
+    &middot;
     <a href="https://github.com/MarkEdit-app/localizations/issues/new">Report a translation issue</a>
   </footer>
 </body>
