@@ -1,1367 +1,2478 @@
 {
   "labels" : {
-    "%d of %d" : [
-      "Index of matches, such as 1 of 3"
-    ],
-    "1 tab" : [
-      "Use 1 tab as the indent unit"
-    ],
-    "2 spaces" : [
-      "Use 2 spaces as the indent unit"
-    ],
-    "2 tabs" : [
-      "Use 2 tabs as the indent unit"
-    ],
-    "4 spaces" : [
-      "Use 4 spaces as the indent unit"
-    ],
-    "Actions" : [
-      "Toolbar menu of extension manager actions"
-    ],
-    "Active line indicator" : [
-      "Option to show active line indicator"
-    ],
-    "Add Bookmarks" : [
-      "Menu and button title to bookmark files and folders"
-    ],
-    "Add the Markdown View Modes extension for mixed, side-by-side, and overlay modes." : [
-      "Message recommending the preview extension"
-    ],
-    "All" : [
-      "Button title, perform actions to all items"
-    ],
-    "Allow MarkEdit to access the selected files and folders." : [
-      "Open panel message explaining bookmark access"
-    ],
-    "Always" : [
-      "Always show invisibles"
-    ],
-    "Appearance:" : [
-      "Appearance for the app"
-    ],
-    "Argument “%@” not found in event descriptor, the descriptor is likely malformed." : [
-      "Script error when a command argument is missing due to a corrupted Apple Event"
-    ],
-    "Ask Before Updating" : [
-      "Update behavior: prompt before updating"
-    ],
-    "Assistant" : [
-      "Window title for assistant settings"
-    ],
-    "Autocomplete:" : [
-      "Label for autocomplete options"
-    ],
-    "Automatic" : [
-      "Automatic window tabbing mode"
-    ],
-    "Bold" : [
-      "Toolbar item to toggle bold"
-    ],
-    "Bookmarks" : [
-      "Quick Search filter for granted files and folders"
-    ],
-    "Cancel" : [
-      "Button title, cancel an action"
-    ],
-    "Cannot export files with extension “%@”, supported extensions: %@." : [
-      "Script error when attempting to save files with an unsupported extension"
-    ],
-    "Case Sensitive" : [
-      "Toggle case sensitive search"
-    ],
-    "Categories" : [
-      "Sidebar heading for extension browse groups"
-    ],
-    "Characters" : [
-      "Statistics label: count characters"
-    ],
-    "Check Version History" : [
-      "Title for the \"Check Version History\" button"
-    ],
-    "Classic Mac OS (CR)" : [
-      "Line endings used on Classic Mac OS"
-    ],
-    "Clear Recents" : [
-      "Menu item: clear recents"
-    ],
-    "Column" : [
-      "Column name for table creation"
-    ],
-    "Comments" : [
-      "Statistics label: count comments"
-    ],
-    "Compact" : [
-      "Compact mode for window toolbar"
-    ],
-    "Completion:" : [
-      "Label for word completion options"
-    ],
-    "Contents" : [
-      "Quick Search filter for active-document text"
-    ],
-    "Control Character" : [
-      "Phrase used in CodeMirror to indicate control character"
-    ],
-    "Copy Install Link" : [
-      "Menu item to copy an extension's MarkEdit install deep link"
-    ],
-    "Copy Pandoc Command" : [
-      "Toolbar item to copy pandoc command"
-    ],
-    "Copy Registry Link" : [
-      "Menu item to copy an extension's public registry page link"
-    ],
-    "Couldn’t find a command to handle incoming Apple Event." : [
-      "Script error when MarkEdit has no command to handle the incoming Apple Event"
-    ],
-    "Couldn’t find the extension “%@” in the registry." : [
-      "Error when a deep-link id does not resolve in the registry"
-    ],
-    "Couldn’t reach the extension registry." : [
-      "Error shown when the registry can't be loaded"
-    ],
-    "Current Document" : [
-      "Quick Search filter section for the active document"
-    ],
-    "Dark" : [
-      "Always use dark mode for the app"
-    ],
-    "Dark Theme:" : [
-      "Dark theme for the editor"
-    ],
-    "Dark Themes" : [
-      "Dark theme section title"
-    ],
-    "Default Line Endings:" : [
-      "Line endings for creating new files"
-    ],
-    "Default Text Encoding:" : [
-      "Text encoding for opening and saving files"
-    ],
-    "Delete" : [
-      "Button title, confirm the deletion"
-    ],
-    "Delete previous versions?" : [
-      "Alert title to confirm deleting previous file versions"
-    ],
-    "Diacritic Insensitive" : [
-      "Toggle diacritic insensitive search"
-    ],
-    "Diff Chars" : [
-      "Diff by characters"
-    ],
-    "Diff Lines" : [
-      "Diff by lines"
-    ],
-    "Diff Words" : [
-      "Diff by words"
-    ],
-    "Dim inactive lines" : [
-      "Explanation for focus mode"
-    ],
-    "Disable Update Checks" : [
-      "Title for the \"Disable Update Checks\" button"
-    ],
-    "Disallowed" : [
-      "Disallowed window tabbing mode"
-    ],
-    "Discover" : [
-      "Extension manager mode: browse the registry"
-    ],
-    "Display & Preview" : [
-      "Extension group for display and preview"
-    ],
-    "Document" : [
-      "Statistics mode: full document"
-    ],
-    "Done" : [
-      "Button title, confirm an action"
-    ],
-    "Downloading%@" : [
-      "Menu title format for the update download, the placeholder is an animated ellipsis"
-    ],
-    "Edit Behavior:" : [
-      "Editor behavior like focus mode and typewriter mode"
-    ],
-    "Editing" : [
-      "Extension group for text editing"
-    ],
-    "Editor" : [
-      "Window title for editor settings"
-    ],
-    "Enable Previews" : [
-      "Title inviting users to enable previews with an extension"
-    ],
-    "Enabled" : [
-      "Toggle title for enabling an installed extension"
-    ],
-    "Enter the line number and hit return" : [
-      "Help text for goto line window"
-    ],
-    "Export & Publishing" : [
-      "Extension group for exporting and publishing"
-    ],
-    "Extension Error" : [
-      "Title for a failed extension manager action, including uninstalling"
-    ],
-    "Extension Installed" : [
-      "Title for the extension installed confirmation"
-    ],
-    "Extension Updates Available" : [
-      "Title for the extension updates prompt"
-    ],
-    "Extensions" : [
-      "Title of the extension manager window"
-    ],
-    "Extensions Updated" : [
-      "Title shown after extensions are updated"
-    ],
-    "Failed to get the update." : [
-      "Title for failed to get the update"
-    ],
-    "Failed to install the extension." : [
-      "Title for a failed extension installation"
-    ],
-    "Failed to install the update." : [
-      "Title for failed to install the update"
-    ],
-    "Featured" : [
-      "Badge shown for featured extensions recommended by MarkEdit"
-    ],
-    "File Extension:" : [
-      "Label for save panel accessory view (shorter than 'Filename Extension' to avoid save panel layout issues)"
-    ],
-    "File Size" : [
-      "Statistics label: count file size"
-    ],
-    "Filter Results" : [
-      "Quick Search filter menu accessibility label"
-    ],
-    "Find" : [
-      "Find mode in search menu"
-    ],
-    "Find Selection" : [
-      "Menu item: use selection to find"
-    ],
-    "Find files faster with Quick Search (⇧⌘O)." : [
-      "Open panel hint, hidden after the first successful Quick Search action"
-    ],
-    "Fold Line" : [
-      "Phrase used in CodeMirror fold a line"
-    ],
-    "Folded Code" : [
-      "Phrase used in CodeMirror to indicated folded code"
-    ],
-    "Folded Lines" : [
-      "Phrase used in CodeMirror to indicate folded lines"
-    ],
-    "Font:" : [
-      "Label for font settings"
-    ],
-    "Format Files:" : [
-      "Label for file formatting options"
-    ],
-    "Format when saving files." : [
-      "Hint for format files on save"
-    ],
-    "General" : [
-      "Window title for general settings"
-    ],
-    "Get Markdown View Modes" : [
-      "Button to get the preview extension"
-    ],
-    "Get More Themes…" : [
-      "Open the theme catalog from the theme picker"
-    ],
-    "Go to Line" : [
-      "Placeholder text for goto line window"
-    ],
-    "Guessed words" : [
-      "Option for guessed words suggestion"
-    ],
-    "Headers" : [
-      "Toolbar item to toggle heading levels"
-    ],
-    "Headings" : [
-      "Quick Search filter for active-document headings"
-    ],
-    "Help…" : [
-      "Quick Search filter menu item opening its documentation"
-    ],
-    "Hidden" : [
-      "Hidden mode for window toolbar"
-    ],
-    "Homepage" : [
-      "Link to an extension's homepage"
-    ],
-    "Horizontal Rule" : [
-      "Toolbar item to insert horizontal rule"
-    ],
-    "Indents more" : [
-      "Press tab key to indent more"
-    ],
-    "Inline Predictions" : [
-      "Whether to allow inline predictions"
-    ],
-    "Insert Code" : [
-      "Toolbar item to insert code"
-    ],
-    "Insert Image" : [
-      "Toolbar item to insert image"
-    ],
-    "Insert Line Break" : [
-      "Insert a line break into the current editor"
-    ],
-    "Insert Link" : [
-      "Toolbar item to insert link"
-    ],
-    "Insert Tab" : [
-      "Insert a tab into the current editor"
-    ],
-    "Insert final newline" : [
-      "Option for inserting newline at end of file"
-    ],
-    "Inserts 2 spaces" : [
-      "Press tab key to insert 2 spaces"
-    ],
-    "Inserts 4 spaces" : [
-      "Press tab key to insert 4 spaces"
-    ],
-    "Inserts tab character" : [
-      "Default tab key behavior"
-    ],
-    "Install" : [
-      "Button title to confirm installing an extension"
-    ],
-    "Install from URL…" : [
-      "Menu item to install an extension from a URL"
-    ],
-    "Install on Quit" : [
-      "Title for declining an immediate restart, the staged update is applied on quit"
-    ],
-    "Installed" : [
-      "Extension manager mode: installed extensions"
-    ],
-    "Italic" : [
-      "Toolbar item to toggle italic"
-    ],
-    "Item" : [
-      "Item name for table creation"
-    ],
-    "JavaScript evaluation failed at line %d, column %d: %@" : [
-      "Script error when JavaScript evaluation raises a detailed error"
-    ],
-    "JavaScript evaluation failed for an unknown reason." : [
-      "Script error when JavaScript evaluation raises an error with no details"
-    ],
-    "Keep caret in the middle" : [
-      "Explanation for typewriter mode"
-    ],
-    "Later" : [
-      "Button title to postpone relaunching after installing an extension"
-    ],
-    "Light" : [
-      "Always use light mode for the app"
-    ],
-    "Light Theme:" : [
-      "Light theme for the editor"
-    ],
-    "Light Themes" : [
-      "Light theme section title"
-    ],
-    "Line Height:" : [
-      "Label for line height option"
-    ],
-    "Line Wrapping:" : [
-      "Label for line wrapping option"
-    ],
-    "Line numbers" : [
-      "Option to show line numbers"
-    ],
-    "Literal Search" : [
-      "Toggle literal search"
-    ],
-    "Local" : [
-      "Label for a local extension that isn't tracked by the registry"
-    ],
-    "MarkEdit %@ is available!" : [
-      "Title for new version available"
-    ],
-    "MarkEdit %@ is currently the latest version." : [
-      "Message for the up-to-date info"
-    ],
-    "MarkEdit %@ is ready to install!" : [
-      "Title for a downloaded update waiting to be installed"
-    ],
-    "MarkEdit (Safe Mode)" : [
-      "App menu title when running without customizations"
-    ],
-    "Menu Actions" : [
-      "Quick Search filter for menu actions"
-    ],
-    "Navigation" : [
-      "Extension group for navigation"
-    ],
-    "Never" : [
-      "Never show invisibles"
-    ],
-    "Never Check" : [
-      "Update behavior: never reach the registry in the background"
-    ],
-    "New Document" : [
-      "Menu item: create a new document"
-    ],
-    "New Filename Extension:" : [
-      "Filename extension for new files"
-    ],
-    "New Window Behavior:" : [
-      "Behavior when creating new windows"
-    ],
-    "Next" : [
-      "Button title, move to the next item"
-    ],
-    "No editor for document “%@” found." : [
-      "Script error when MarkEdit cannot find the editor view to run document commands in"
-    ],
-    "No extensions found." : [
-      "Empty state for a catalog or search result list"
-    ],
-    "No extensions installed." : [
-      "Empty state for installed extensions"
-    ],
-    "No recent releases." : [
-      "Empty Discover list when there have been no recent registry releases"
-    ],
-    "No updates available." : [
-      "Empty state when the installed list is filtered to updates only"
-    ],
-    "No versions match the specified condition." : [
-      "Alert title for no versions found"
-    ],
-    "Normal" : [
-      "Normal line spacing",
-      "Normal mode for window toolbar"
-    ],
-    "Not Now" : [
-      "Title for the \"Not Now\" button"
-    ],
-    "Number of versions to delete: %d" : [
-      "Number of previous file versions to delete"
-    ],
-    "Official" : [
-      "Badge shown for extensions authored by the MarkEdit-app organization"
-    ],
-    "Official Website" : [
-      "Menu item to open the extensions official website"
-    ],
-    "Open Document" : [
-      "Menu item: open an existing document"
-    ],
-    "Open Font Panel…" : [
-      "Menu item for selecting custom fonts"
-    ],
-    "Open Scripts Folder" : [
-      "Menu item to reveal the extensions scripts folder"
-    ],
-    "Paragraphs" : [
-      "Statistics label: count paragraphs"
-    ],
-    "Please check your network connection or get the latest release from the version history." : [
-      "Message for failed to get the update"
-    ],
-    "Please try again later or get the latest release from the version history." : [
-      "Message for failed to install the update"
-    ],
-    "Prefer Indent Using:" : [
-      "Label for indent unit settings"
-    ],
-    "Preferred" : [
-      "Preferred window tabbing mode"
-    ],
-    "Press ⌥ ⎋ to show the panel." : [
-      "Hint for using word completion"
-    ],
-    "Preview" : [
-      "Button title for code preview"
-    ],
-    "Previous" : [
-      "Button title, move to the previous item"
-    ],
-    "Quick Search" : [
-      "Quick Search option in new window settings"
-    ],
-    "Quick Search for bookmarked files" : [
-      "Quick Search placeholder for bookmarked files"
-    ],
-    "Quick Search for commands" : [
-      "Quick Search placeholder for menu commands"
-    ],
-    "Quick Search for files, text, and commands" : [
-      "Quick Search placeholder for all results"
-    ],
-    "Quick Search for headings" : [
-      "Quick Search placeholder for headings in the current document"
-    ],
-    "Quick Search for recent files" : [
-      "Quick Search placeholder for recent files"
-    ],
-    "Quick Search for text" : [
-      "Quick Search placeholder for text in the current document"
-    ],
-    "Quit always keeps windows" : [
-      "Whether to keep windows when quit the app"
-    ],
-    "Quote" : [
-      "Toolbar item to toggle blockquote"
-    ],
-    "Read Time" : [
-      "Statistics label: count read time"
-    ],
-    "Recent Searches" : [
-      "Menu item: recent searches"
-    ],
-    "Recents" : [
-      "Quick Search filter for recent documents"
-    ],
-    "Reduce Transparency:" : [
-      "Label for the option to reduce window transparency"
-    ],
-    "Refresh" : [
-      "Menu item to refetch the extension registry"
-    ],
-    "Refreshing…" : [
-      "State shown while the extension list is being refreshed"
-    ],
-    "Regular Expression" : [
-      "Toggle regular expression for search"
-    ],
-    "Relaunch" : [
-      "Button title to relaunch the app after installing an extension"
-    ],
-    "Relaunch MarkEdit to start using “%@”." : [
-      "Message (format) shown after an extension is installed"
-    ],
-    "Relaunch MarkEdit to use the updated extensions." : [
-      "Message shown after extensions are updated"
-    ],
-    "Relaunch to apply your changes." : [
-      "Notice shown when extension changes need a relaunch"
-    ],
-    "Relaxed" : [
-      "Relaxed line spacing"
-    ],
-    "Remind Me Later" : [
-      "Title for the \"Remind Me Later\" button"
-    ],
-    "Remove the toolbar blur" : [
-      "Explanation for the option to reduce window transparency"
-    ],
-    "Render Invisibles:" : [
-      "Label for invisibles behavior setting"
-    ],
-    "Replace" : [
-      "Replace mode in search menu"
-    ],
-    "Replace All" : [
-      "Replace all occurrences"
-    ],
-    "Replace All in Selection" : [
-      "Replace all occurrences in selection"
-    ],
-    "Restart Now" : [
-      "Title for the \"Restart Now\" button"
-    ],
-    "Retry" : [
-      "Button to retry reaching the extension registry"
-    ],
-    "Reveal" : [
-      "Button title to reveal an installed extension file in Finder"
-    ],
-    "Reveal in Finder" : [
-      "Menu item to reveal a bookmarked file or folder"
-    ],
-    "Revert to This Version" : [
-      "Title for button to select a file version"
-    ],
-    "Revoke All" : [
-      "Menu item to remove all bookmarks and release their access"
-    ],
-    "Revoke Bookmark" : [
-      "Menu item to remove a bookmark and release its access"
-    ],
-    "Search Actions" : [
-      "Search actions, like select all, select all in selection"
-    ],
-    "Search files, the current document, and menu actions" : [
-      "Accessibility help for Quick Search"
-    ],
-    "Select All" : [
-      "Select all occurrences"
-    ],
-    "Select All Occurrences" : [
-      "Menu item: select all occurrences"
-    ],
-    "Select All in Selection" : [
-      "Select all occurrences in selection"
-    ],
-    "Selected" : [
-      "General title that indicates something is selected"
-    ],
-    "Selection" : [
-      "Statistics mode: selection",
-      "Show invisibles for selected ranges"
-    ],
-    "Selection status" : [
-      "Option to show selection status"
-    ],
-    "Select…" : [
-      "Menu label for selecting fonts"
-    ],
-    "Sentences" : [
-      "Statistics label: count sentences"
-    ],
-    "Settings…" : [
-      "Button to open Editor settings from an installed CSS theme"
-    ],
-    "Share this document" : [
-      "Toolbar item to share the document"
-    ],
-    "Show Available Updates" : [
-      "Update behavior: only surface updates in the Extensions window"
-    ],
-    "Show Hidden Files" : [
-      "Label for save panel accessory view"
-    ],
-    "Show:" : [
-      "Label for display options"
-    ],
-    "Skip This Version" : [
-      "Title for the \"Skip This Version\" button"
-    ],
-    "Standard words" : [
-      "Option for standard words suggestion"
-    ],
-    "Statistics" : [
-      "Toolbar item to show statistics"
-    ],
-    "Strikethrough" : [
-      "Toolbar item to toggle strikethrough"
-    ],
-    "Submit an Extension…" : [
-      "Menu item to open the extension contributing guide"
-    ],
-    "Suggest while typing" : [
-      "Whether to suggest while typing"
-    ],
-    "System" : [
-      "Follow the system appearance"
-    ],
-    "System Default" : [
-      "System default font name"
-    ],
-    "System Mono" : [
-      "System mono font name"
-    ],
-    "System Rounded" : [
-      "System rounded font name"
-    ],
-    "System Serif" : [
-      "System serif font name"
-    ],
-    "Tab Key:" : [
-      "Label for tab key behavior settings"
-    ],
-    "Tabbing Mode:" : [
-      "Label for window tabbing mode settings"
-    ],
-    "Table" : [
-      "Toolbar item to insert table"
-    ],
-    "Table of Contents" : [
-      "Toolbar item to show table of contents"
-    ],
-    "Text Encoding:" : [
-      "Label for save panel accessory view"
-    ],
-    "Text Format" : [
-      "Toolbar item to use text format menu"
-    ],
-    "The extension couldn’t be downloaded or verified." : [
-      "Message for a failed extension installation"
-    ],
-    "The extension files or configuration couldn’t be saved." : [
-      "Error when saving an extension or its configuration fails"
-    ],
-    "The update will be applied the next time MarkEdit launches." : [
-      "Message for a downloaded update waiting to be installed"
-    ],
-    "Themes" : [
-      "Theme section of the extension manager"
-    ],
-    "This action cannot be undone." : [
-      "Alert message for cannot undo"
-    ],
-    "This extension requires MarkEdit %@ or later." : [
-      "Error (format) when an extension needs a newer app version"
-    ],
-    "This release requires macOS %@ or later and cannot be installed without upgrading your operating system." : [
-      "Message for minimum required OS version"
-    ],
-    "This removes the installed file." : [
-      "Message shown when confirming an extension uninstall"
-    ],
-    "Tight" : [
-      "Tight line spacing"
-    ],
-    "Toggle List" : [
-      "Toolbar item to toggle bullet list"
-    ],
-    "Toolbar Mode:" : [
-      "Label for window toolbar mode"
-    ],
-    "Trailing" : [
-      "Show trailing invisibles"
-    ],
-    "Trim trailing whitespace" : [
-      "Option for trimming trailing whitespaces"
-    ],
-    "Turn off to keep the extension installed but inactive" : [
-      "Tooltip explaining the enable switch"
-    ],
-    "Unavailable Bookmark %d" : [
-      "Title for an unresolvable bookmark, numbered by its position"
-    ],
-    "Unfold" : [
-      "Phrase used in CodeMirror to unfold a piece of text"
-    ],
-    "Unfold Line" : [
-      "Phrase used in CodeMirror to unfold a line"
-    ],
-    "Unfolded Lines" : [
-      "Phrase used in CodeMirror to indicate unfolded lines"
-    ],
-    "Uninstall" : [
-      "Button title to uninstall an extension"
-    ],
-    "Uninstall “%@”?" : [
-      "Title (format) to confirm uninstalling an extension"
-    ],
-    "Update" : [
-      "Button title to install extension updates"
-    ],
-    "Update All" : [
-      "Menu item to update all extensions with available updates"
-    ],
-    "Update Automatically" : [
-      "Update behavior: update automatically"
-    ],
-    "Update Behavior" : [
-      "Submenu title for how the app handles extension updates, from never checking to fully automatic"
-    ],
-    "Update Now" : [
-      "Title for the \"Update Now\" button"
-    ],
-    "Update to %@" : [
-      "Button title (format) to update an extension to a version"
-    ],
-    "Updates" : [
-      "Extension manager mode: installed extensions filtered to those with available updates"
-    ],
-    "Updating…" : [
-      "State shown while extensions are being updated"
-    ],
-    "Utilities" : [
-      "Extension group for other tools"
-    ],
-    "View Release Details…" : [
-      "Menu title that brings up the update dialog, where the release notes and actions live"
-    ],
-    "View Release Page" : [
-      "Title for the \"View Release Page\" button",
-      "Button in the release notes popover to open the release page"
-    ],
-    "What’s New" : [
-      "Button revealing an extension's latest release notes in a popover"
-    ],
-    "What’s new in %@" : [
-      "Title for the release notes of an installed or staged update"
-    ],
-    "Whole Word" : [
-      "Toggle whole word search"
-    ],
-    "Window" : [
-      "Window title for window settings"
-    ],
-    "Window Restoration:" : [
-      "Label for window restoration options"
-    ],
-    "Windows (CRLF)" : [
-      "Line endings used on Windows"
-    ],
-    "Words" : [
-      "Statistics label: count words"
-    ],
-    "Words in document" : [
-      "Option for words in documents suggestion"
-    ],
-    "Wrap lines to editor width" : [
-      "Explanation for line wrapping option"
-    ],
-    "Writing & Review" : [
-      "Extension group for writing and reviewing"
-    ],
-    "Wrong file extension for type “%@”, use “.%@” instead." : [
-      "Script save error when the path extension does not match the output type"
-    ],
-    "You’re up-to-date!" : [
-      "Title for the up-to-date info"
-    ],
-    "macOS / Unix (LF)" : [
-      "Line endings used on macOS and Unix"
-    ],
-    "title" : [
-      "Default title used for link insertion"
-    ],
-    "↑  %@ is ready" : [
-      "Menu title format for a downloaded update waiting to be installed"
-    ],
-    "↑  Update to %@" : [
-      "Menu title format for a new version available"
-    ],
-    "⌘-click to follow" : [
-      "Tooltip for links"
-    ],
-    "⌘-click to toggle todo" : [
-      "Tooltip for tasks"
-    ]
+    "%d of %d" : {
+      "comments" : [
+        "Index of matches, such as 1 of 3"
+      ]
+    },
+    "1 tab" : {
+      "comments" : [
+        "Use 1 tab as the indent unit"
+      ]
+    },
+    "2 spaces" : {
+      "comments" : [
+        "Use 2 spaces as the indent unit"
+      ]
+    },
+    "2 tabs" : {
+      "comments" : [
+        "Use 2 tabs as the indent unit"
+      ]
+    },
+    "4 spaces" : {
+      "comments" : [
+        "Use 4 spaces as the indent unit"
+      ]
+    },
+    "Actions" : {
+      "comments" : [
+        "Toolbar menu of extension manager actions"
+      ]
+    },
+    "Active line indicator" : {
+      "comments" : [
+        "Option to show active line indicator"
+      ]
+    },
+    "Add Bookmarks" : {
+      "comments" : [
+        "Menu and button title to bookmark files and folders"
+      ]
+    },
+    "Add the Markdown View Modes extension for mixed, side-by-side, and overlay modes." : {
+      "comments" : [
+        "Message recommending the preview extension"
+      ]
+    },
+    "All" : {
+      "comments" : [
+        "Button title, perform actions to all items"
+      ]
+    },
+    "Allow MarkEdit to access the selected files and folders." : {
+      "comments" : [
+        "Open panel message explaining bookmark access"
+      ]
+    },
+    "Always" : {
+      "comments" : [
+        "Always show invisibles"
+      ]
+    },
+    "Appearance:" : {
+      "comments" : [
+        "Appearance for the app"
+      ]
+    },
+    "Argument “%@” not found in event descriptor, the descriptor is likely malformed." : {
+      "comments" : [
+        "Script error when a command argument is missing due to a corrupted Apple Event"
+      ]
+    },
+    "Ask Before Updating" : {
+      "comments" : [
+        "Update behavior: prompt before updating"
+      ]
+    },
+    "Assistant" : {
+      "comments" : [
+        "Window title for assistant settings"
+      ]
+    },
+    "Autocomplete:" : {
+      "comments" : [
+        "Label for autocomplete options"
+      ]
+    },
+    "Automatic" : {
+      "comments" : [
+        "Automatic window tabbing mode"
+      ]
+    },
+    "Bold" : {
+      "comments" : [
+        "Toolbar item to toggle bold"
+      ]
+    },
+    "Bookmarks" : {
+      "comments" : [
+        "Quick Search filter for granted files and folders"
+      ]
+    },
+    "Cancel" : {
+      "comments" : [
+        "Button title, cancel an action"
+      ]
+    },
+    "Cannot export files with extension “%@”, supported extensions: %@." : {
+      "comments" : [
+        "Script error when attempting to save files with an unsupported extension"
+      ]
+    },
+    "Case Sensitive" : {
+      "comments" : [
+        "Toggle case sensitive search"
+      ]
+    },
+    "Categories" : {
+      "comments" : [
+        "Sidebar heading for extension browse groups"
+      ]
+    },
+    "Characters" : {
+      "comments" : [
+        "Statistics label: count characters"
+      ]
+    },
+    "Check Version History" : {
+      "comments" : [
+        "Title for the \"Check Version History\" button"
+      ]
+    },
+    "Classic Mac OS (CR)" : {
+      "comments" : [
+        "Line endings used on Classic Mac OS"
+      ]
+    },
+    "Clear Recents" : {
+      "comments" : [
+        "Menu item: clear recents"
+      ]
+    },
+    "Column" : {
+      "comments" : [
+        "Column name for table creation"
+      ]
+    },
+    "Comments" : {
+      "comments" : [
+        "Statistics label: count comments"
+      ]
+    },
+    "Compact" : {
+      "comments" : [
+        "Compact mode for window toolbar"
+      ]
+    },
+    "Completion:" : {
+      "comments" : [
+        "Label for word completion options"
+      ]
+    },
+    "Contents" : {
+      "comments" : [
+        "Quick Search filter for active-document text"
+      ]
+    },
+    "Control Character" : {
+      "comments" : [
+        "Phrase used in CodeMirror to indicate control character"
+      ]
+    },
+    "Copy Install Link" : {
+      "comments" : [
+        "Menu item to copy an extension's MarkEdit install deep link"
+      ]
+    },
+    "Copy Pandoc Command" : {
+      "comments" : [
+        "Toolbar item to copy pandoc command"
+      ]
+    },
+    "Copy Registry Link" : {
+      "comments" : [
+        "Menu item to copy an extension's public registry page link"
+      ]
+    },
+    "Couldn’t find a command to handle incoming Apple Event." : {
+      "comments" : [
+        "Script error when MarkEdit has no command to handle the incoming Apple Event"
+      ]
+    },
+    "Couldn’t find the extension “%@” in the registry." : {
+      "comments" : [
+        "Error when a deep-link id does not resolve in the registry"
+      ]
+    },
+    "Couldn’t reach the extension registry." : {
+      "comments" : [
+        "Error shown when the registry can't be loaded"
+      ]
+    },
+    "Current Document" : {
+      "comments" : [
+        "Quick Search filter section for the active document"
+      ]
+    },
+    "Dark" : {
+      "comments" : [
+        "Always use dark mode for the app"
+      ]
+    },
+    "Dark Theme:" : {
+      "comments" : [
+        "Dark theme for the editor"
+      ]
+    },
+    "Dark Themes" : {
+      "comments" : [
+        "Dark theme section title"
+      ]
+    },
+    "Default Line Endings:" : {
+      "comments" : [
+        "Line endings for creating new files"
+      ]
+    },
+    "Default Text Encoding:" : {
+      "comments" : [
+        "Text encoding for opening and saving files"
+      ]
+    },
+    "Delete" : {
+      "comments" : [
+        "Button title, confirm the deletion"
+      ]
+    },
+    "Delete previous versions?" : {
+      "comments" : [
+        "Alert title to confirm deleting previous file versions"
+      ]
+    },
+    "Diacritic Insensitive" : {
+      "comments" : [
+        "Toggle diacritic insensitive search"
+      ]
+    },
+    "Diff Chars" : {
+      "comments" : [
+        "Diff by characters"
+      ]
+    },
+    "Diff Lines" : {
+      "comments" : [
+        "Diff by lines"
+      ]
+    },
+    "Diff Words" : {
+      "comments" : [
+        "Diff by words"
+      ]
+    },
+    "Dim inactive lines" : {
+      "comments" : [
+        "Explanation for focus mode"
+      ]
+    },
+    "Disable Update Checks" : {
+      "comments" : [
+        "Title for the \"Disable Update Checks\" button"
+      ]
+    },
+    "Disallowed" : {
+      "comments" : [
+        "Disallowed window tabbing mode"
+      ]
+    },
+    "Discover" : {
+      "comments" : [
+        "Extension manager mode: browse the registry"
+      ]
+    },
+    "Display & Preview" : {
+      "comments" : [
+        "Extension group for display and preview"
+      ]
+    },
+    "Document" : {
+      "comments" : [
+        "Statistics mode: full document"
+      ]
+    },
+    "Done" : {
+      "comments" : [
+        "Button title, confirm an action"
+      ]
+    },
+    "Downloading%@" : {
+      "comments" : [
+        "Menu title format for the update download, the placeholder is an animated ellipsis"
+      ]
+    },
+    "Edit Behavior:" : {
+      "comments" : [
+        "Editor behavior like focus mode and typewriter mode"
+      ]
+    },
+    "Editing" : {
+      "comments" : [
+        "Extension group for text editing"
+      ]
+    },
+    "Editor" : {
+      "comments" : [
+        "Window title for editor settings"
+      ]
+    },
+    "Enable Previews" : {
+      "comments" : [
+        "Title inviting users to enable previews with an extension"
+      ]
+    },
+    "Enabled" : {
+      "comments" : [
+        "Toggle title for enabling an installed extension"
+      ]
+    },
+    "Enter the line number and hit return" : {
+      "comments" : [
+        "Help text for goto line window"
+      ]
+    },
+    "Export & Publishing" : {
+      "comments" : [
+        "Extension group for exporting and publishing"
+      ]
+    },
+    "Extension Error" : {
+      "comments" : [
+        "Title for a failed extension manager action, including uninstalling"
+      ]
+    },
+    "Extension Installed" : {
+      "comments" : [
+        "Title for the extension installed confirmation"
+      ]
+    },
+    "Extension Updates Available" : {
+      "comments" : [
+        "Title for the extension updates prompt"
+      ]
+    },
+    "Extensions" : {
+      "comments" : [
+        "Title of the extension manager window"
+      ]
+    },
+    "Extensions Updated" : {
+      "comments" : [
+        "Title shown after extensions are updated"
+      ]
+    },
+    "Failed to get the update." : {
+      "comments" : [
+        "Title for failed to get the update"
+      ]
+    },
+    "Failed to install the extension." : {
+      "comments" : [
+        "Title for a failed extension installation"
+      ]
+    },
+    "Failed to install the update." : {
+      "comments" : [
+        "Title for failed to install the update"
+      ]
+    },
+    "Featured" : {
+      "comments" : [
+        "Badge shown for featured extensions recommended by MarkEdit"
+      ]
+    },
+    "File Extension:" : {
+      "comments" : [
+        "Label for save panel accessory view (shorter than 'Filename Extension' to avoid save panel layout issues)"
+      ]
+    },
+    "File Size" : {
+      "comments" : [
+        "Statistics label: count file size"
+      ]
+    },
+    "Filter Results" : {
+      "comments" : [
+        "Quick Search filter menu accessibility label"
+      ]
+    },
+    "Find" : {
+      "comments" : [
+        "Find mode in search menu"
+      ]
+    },
+    "Find Selection" : {
+      "comments" : [
+        "Menu item: use selection to find"
+      ]
+    },
+    "Find files faster with Quick Search (⇧⌘O)." : {
+      "comments" : [
+        "Open panel hint, hidden after the first successful Quick Search action"
+      ]
+    },
+    "Fold Line" : {
+      "comments" : [
+        "Phrase used in CodeMirror fold a line"
+      ]
+    },
+    "Folded Code" : {
+      "comments" : [
+        "Phrase used in CodeMirror to indicated folded code"
+      ]
+    },
+    "Folded Lines" : {
+      "comments" : [
+        "Phrase used in CodeMirror to indicate folded lines"
+      ]
+    },
+    "Font:" : {
+      "comments" : [
+        "Label for font settings"
+      ]
+    },
+    "Format Files:" : {
+      "comments" : [
+        "Label for file formatting options"
+      ]
+    },
+    "Format when saving files." : {
+      "comments" : [
+        "Hint for format files on save"
+      ]
+    },
+    "General" : {
+      "comments" : [
+        "Window title for general settings"
+      ]
+    },
+    "Get Markdown View Modes" : {
+      "comments" : [
+        "Button to get the preview extension"
+      ]
+    },
+    "Get More Themes…" : {
+      "comments" : [
+        "Open the theme catalog from the theme picker"
+      ]
+    },
+    "Go to Line" : {
+      "comments" : [
+        "Placeholder text for goto line window"
+      ]
+    },
+    "Guessed words" : {
+      "comments" : [
+        "Option for guessed words suggestion"
+      ]
+    },
+    "Headers" : {
+      "comments" : [
+        "Toolbar item to toggle heading levels"
+      ]
+    },
+    "Headings" : {
+      "comments" : [
+        "Quick Search filter for active-document headings"
+      ]
+    },
+    "Help…" : {
+      "comments" : [
+        "Quick Search filter menu item opening its documentation"
+      ]
+    },
+    "Hidden" : {
+      "comments" : [
+        "Hidden mode for window toolbar"
+      ]
+    },
+    "Homepage" : {
+      "comments" : [
+        "Link to an extension's homepage"
+      ]
+    },
+    "Horizontal Rule" : {
+      "comments" : [
+        "Toolbar item to insert horizontal rule"
+      ]
+    },
+    "Indents more" : {
+      "comments" : [
+        "Press tab key to indent more"
+      ]
+    },
+    "Inline Predictions" : {
+      "comments" : [
+        "Whether to allow inline predictions"
+      ]
+    },
+    "Insert Code" : {
+      "comments" : [
+        "Toolbar item to insert code"
+      ]
+    },
+    "Insert Image" : {
+      "comments" : [
+        "Toolbar item to insert image"
+      ]
+    },
+    "Insert Line Break" : {
+      "comments" : [
+        "Insert a line break into the current editor"
+      ]
+    },
+    "Insert Link" : {
+      "comments" : [
+        "Toolbar item to insert link"
+      ]
+    },
+    "Insert Tab" : {
+      "comments" : [
+        "Insert a tab into the current editor"
+      ]
+    },
+    "Insert final newline" : {
+      "comments" : [
+        "Option for inserting newline at end of file"
+      ]
+    },
+    "Inserts 2 spaces" : {
+      "comments" : [
+        "Press tab key to insert 2 spaces"
+      ]
+    },
+    "Inserts 4 spaces" : {
+      "comments" : [
+        "Press tab key to insert 4 spaces"
+      ]
+    },
+    "Inserts tab character" : {
+      "comments" : [
+        "Default tab key behavior"
+      ]
+    },
+    "Install" : {
+      "comments" : [
+        "Button title to confirm installing an extension"
+      ]
+    },
+    "Install from URL…" : {
+      "comments" : [
+        "Menu item to install an extension from a URL"
+      ]
+    },
+    "Install on Quit" : {
+      "comments" : [
+        "Title for declining an immediate restart, the staged update is applied on quit"
+      ]
+    },
+    "Installed" : {
+      "comments" : [
+        "Extension manager mode: installed extensions"
+      ]
+    },
+    "Italic" : {
+      "comments" : [
+        "Toolbar item to toggle italic"
+      ]
+    },
+    "Item" : {
+      "comments" : [
+        "Item name for table creation"
+      ]
+    },
+    "JavaScript evaluation failed at line %d, column %d: %@" : {
+      "comments" : [
+        "Script error when JavaScript evaluation raises a detailed error"
+      ]
+    },
+    "JavaScript evaluation failed for an unknown reason." : {
+      "comments" : [
+        "Script error when JavaScript evaluation raises an error with no details"
+      ]
+    },
+    "Keep caret in the middle" : {
+      "comments" : [
+        "Explanation for typewriter mode"
+      ]
+    },
+    "Later" : {
+      "comments" : [
+        "Button title to postpone relaunching after installing an extension"
+      ]
+    },
+    "Light" : {
+      "comments" : [
+        "Always use light mode for the app"
+      ]
+    },
+    "Light Theme:" : {
+      "comments" : [
+        "Light theme for the editor"
+      ]
+    },
+    "Light Themes" : {
+      "comments" : [
+        "Light theme section title"
+      ]
+    },
+    "Line Height:" : {
+      "comments" : [
+        "Label for line height option"
+      ]
+    },
+    "Line Wrapping:" : {
+      "comments" : [
+        "Label for line wrapping option"
+      ]
+    },
+    "Line numbers" : {
+      "comments" : [
+        "Option to show line numbers"
+      ]
+    },
+    "Literal Search" : {
+      "comments" : [
+        "Toggle literal search"
+      ]
+    },
+    "Local" : {
+      "comments" : [
+        "Label for a local extension that isn't tracked by the registry"
+      ]
+    },
+    "MarkEdit %@ is available!" : {
+      "comments" : [
+        "Title for new version available"
+      ]
+    },
+    "MarkEdit %@ is currently the latest version." : {
+      "comments" : [
+        "Message for the up-to-date info"
+      ]
+    },
+    "MarkEdit %@ is ready to install!" : {
+      "comments" : [
+        "Title for a downloaded update waiting to be installed"
+      ]
+    },
+    "MarkEdit (Safe Mode)" : {
+      "comments" : [
+        "App menu title when running without customizations"
+      ]
+    },
+    "Menu Actions" : {
+      "comments" : [
+        "Quick Search filter for menu actions"
+      ]
+    },
+    "Navigation" : {
+      "comments" : [
+        "Extension group for navigation"
+      ]
+    },
+    "Never" : {
+      "comments" : [
+        "Never show invisibles"
+      ]
+    },
+    "Never Check" : {
+      "comments" : [
+        "Update behavior: never reach the registry in the background"
+      ]
+    },
+    "New Document" : {
+      "comments" : [
+        "Menu item: create a new document"
+      ]
+    },
+    "New Filename Extension:" : {
+      "comments" : [
+        "Filename extension for new files"
+      ]
+    },
+    "New Window Behavior:" : {
+      "comments" : [
+        "Behavior when creating new windows"
+      ]
+    },
+    "Next" : {
+      "comments" : [
+        "Button title, move to the next item"
+      ]
+    },
+    "No editor for document “%@” found." : {
+      "comments" : [
+        "Script error when MarkEdit cannot find the editor view to run document commands in"
+      ]
+    },
+    "No extensions found." : {
+      "comments" : [
+        "Empty state for a catalog or search result list"
+      ]
+    },
+    "No extensions installed." : {
+      "comments" : [
+        "Empty state for installed extensions"
+      ]
+    },
+    "No recent releases." : {
+      "comments" : [
+        "Empty Discover list when there have been no recent registry releases"
+      ]
+    },
+    "No updates available." : {
+      "comments" : [
+        "Empty state when the installed list is filtered to updates only"
+      ]
+    },
+    "No versions match the specified condition." : {
+      "comments" : [
+        "Alert title for no versions found"
+      ]
+    },
+    "Normal" : {
+      "comments" : [
+        "Normal line spacing",
+        "Normal mode for window toolbar"
+      ]
+    },
+    "Not Now" : {
+      "comments" : [
+        "Title for the \"Not Now\" button"
+      ]
+    },
+    "Number of versions to delete: %d" : {
+      "comments" : [
+        "Number of previous file versions to delete"
+      ]
+    },
+    "Official" : {
+      "comments" : [
+        "Badge shown for extensions authored by the MarkEdit-app organization"
+      ]
+    },
+    "Official Website" : {
+      "comments" : [
+        "Menu item to open the extensions official website"
+      ]
+    },
+    "Open Document" : {
+      "comments" : [
+        "Menu item: open an existing document"
+      ]
+    },
+    "Open Font Panel…" : {
+      "comments" : [
+        "Menu item for selecting custom fonts"
+      ]
+    },
+    "Open Scripts Folder" : {
+      "comments" : [
+        "Menu item to reveal the extensions scripts folder"
+      ]
+    },
+    "Paragraphs" : {
+      "comments" : [
+        "Statistics label: count paragraphs"
+      ]
+    },
+    "Please check your network connection or get the latest release from the version history." : {
+      "comments" : [
+        "Message for failed to get the update"
+      ]
+    },
+    "Please try again later or get the latest release from the version history." : {
+      "comments" : [
+        "Message for failed to install the update"
+      ]
+    },
+    "Prefer Indent Using:" : {
+      "comments" : [
+        "Label for indent unit settings"
+      ]
+    },
+    "Preferred" : {
+      "comments" : [
+        "Preferred window tabbing mode"
+      ]
+    },
+    "Press ⌥ ⎋ to show the panel." : {
+      "comments" : [
+        "Hint for using word completion"
+      ]
+    },
+    "Preview" : {
+      "comments" : [
+        "Button title for code preview"
+      ]
+    },
+    "Previous" : {
+      "comments" : [
+        "Button title, move to the previous item"
+      ]
+    },
+    "Quick Search" : {
+      "comments" : [
+        "Quick Search option in new window settings"
+      ]
+    },
+    "Quick Search for bookmarked files" : {
+      "comments" : [
+        "Quick Search placeholder for bookmarked files"
+      ]
+    },
+    "Quick Search for commands" : {
+      "comments" : [
+        "Quick Search placeholder for menu commands"
+      ]
+    },
+    "Quick Search for files, text, and commands" : {
+      "comments" : [
+        "Quick Search placeholder for all results"
+      ]
+    },
+    "Quick Search for headings" : {
+      "comments" : [
+        "Quick Search placeholder for headings in the current document"
+      ]
+    },
+    "Quick Search for recent files" : {
+      "comments" : [
+        "Quick Search placeholder for recent files"
+      ]
+    },
+    "Quick Search for text" : {
+      "comments" : [
+        "Quick Search placeholder for text in the current document"
+      ]
+    },
+    "Quit always keeps windows" : {
+      "comments" : [
+        "Whether to keep windows when quit the app"
+      ]
+    },
+    "Quote" : {
+      "comments" : [
+        "Toolbar item to toggle blockquote"
+      ]
+    },
+    "Read Time" : {
+      "comments" : [
+        "Statistics label: count read time"
+      ]
+    },
+    "Recent Searches" : {
+      "comments" : [
+        "Menu item: recent searches"
+      ]
+    },
+    "Recents" : {
+      "comments" : [
+        "Quick Search filter for recent documents"
+      ]
+    },
+    "Reduce Transparency:" : {
+      "comments" : [
+        "Label for the option to reduce window transparency"
+      ]
+    },
+    "Refresh" : {
+      "comments" : [
+        "Menu item to refetch the extension registry"
+      ]
+    },
+    "Refreshing…" : {
+      "comments" : [
+        "State shown while the extension list is being refreshed"
+      ]
+    },
+    "Regular Expression" : {
+      "comments" : [
+        "Toggle regular expression for search"
+      ]
+    },
+    "Relaunch" : {
+      "comments" : [
+        "Button title to relaunch the app after installing an extension"
+      ]
+    },
+    "Relaunch MarkEdit to start using “%@”." : {
+      "comments" : [
+        "Message (format) shown after an extension is installed"
+      ]
+    },
+    "Relaunch MarkEdit to use the updated extensions." : {
+      "comments" : [
+        "Message shown after extensions are updated"
+      ]
+    },
+    "Relaunch to apply your changes." : {
+      "comments" : [
+        "Notice shown when extension changes need a relaunch"
+      ]
+    },
+    "Relaxed" : {
+      "comments" : [
+        "Relaxed line spacing"
+      ]
+    },
+    "Remind Me Later" : {
+      "comments" : [
+        "Title for the \"Remind Me Later\" button"
+      ]
+    },
+    "Remove the toolbar blur" : {
+      "comments" : [
+        "Explanation for the option to reduce window transparency"
+      ]
+    },
+    "Render Invisibles:" : {
+      "comments" : [
+        "Label for invisibles behavior setting"
+      ]
+    },
+    "Replace" : {
+      "comments" : [
+        "Replace mode in search menu"
+      ]
+    },
+    "Replace All" : {
+      "comments" : [
+        "Replace all occurrences"
+      ]
+    },
+    "Replace All in Selection" : {
+      "comments" : [
+        "Replace all occurrences in selection"
+      ]
+    },
+    "Restart Now" : {
+      "comments" : [
+        "Title for the \"Restart Now\" button"
+      ]
+    },
+    "Retry" : {
+      "comments" : [
+        "Button to retry reaching the extension registry"
+      ]
+    },
+    "Reveal" : {
+      "comments" : [
+        "Button title to reveal an installed extension file in Finder"
+      ]
+    },
+    "Reveal in Finder" : {
+      "comments" : [
+        "Menu item to reveal a bookmarked file or folder"
+      ]
+    },
+    "Revert to This Version" : {
+      "comments" : [
+        "Title for button to select a file version"
+      ]
+    },
+    "Revoke All" : {
+      "comments" : [
+        "Menu item to remove all bookmarks and release their access"
+      ]
+    },
+    "Revoke Bookmark" : {
+      "comments" : [
+        "Menu item to remove a bookmark and release its access"
+      ]
+    },
+    "Search Actions" : {
+      "comments" : [
+        "Search actions, like select all, select all in selection"
+      ]
+    },
+    "Search files, the current document, and menu actions" : {
+      "comments" : [
+        "Accessibility help for Quick Search"
+      ]
+    },
+    "Select All" : {
+      "comments" : [
+        "Select all occurrences"
+      ]
+    },
+    "Select All Occurrences" : {
+      "comments" : [
+        "Menu item: select all occurrences"
+      ]
+    },
+    "Select All in Selection" : {
+      "comments" : [
+        "Select all occurrences in selection"
+      ]
+    },
+    "Selected" : {
+      "comments" : [
+        "General title that indicates something is selected"
+      ]
+    },
+    "Selection" : {
+      "comments" : [
+        "Statistics mode: selection",
+        "Show invisibles for selected ranges"
+      ]
+    },
+    "Selection status" : {
+      "comments" : [
+        "Option to show selection status"
+      ]
+    },
+    "Select…" : {
+      "comments" : [
+        "Menu label for selecting fonts"
+      ]
+    },
+    "Sentences" : {
+      "comments" : [
+        "Statistics label: count sentences"
+      ]
+    },
+    "Settings…" : {
+      "comments" : [
+        "Button to open Editor settings from an installed CSS theme"
+      ]
+    },
+    "Share this document" : {
+      "comments" : [
+        "Toolbar item to share the document"
+      ]
+    },
+    "Show Available Updates" : {
+      "comments" : [
+        "Update behavior: only surface updates in the Extensions window"
+      ]
+    },
+    "Show Hidden Files" : {
+      "comments" : [
+        "Label for save panel accessory view"
+      ]
+    },
+    "Show:" : {
+      "comments" : [
+        "Label for display options"
+      ]
+    },
+    "Skip This Version" : {
+      "comments" : [
+        "Title for the \"Skip This Version\" button"
+      ]
+    },
+    "Standard words" : {
+      "comments" : [
+        "Option for standard words suggestion"
+      ]
+    },
+    "Statistics" : {
+      "comments" : [
+        "Toolbar item to show statistics"
+      ]
+    },
+    "Strikethrough" : {
+      "comments" : [
+        "Toolbar item to toggle strikethrough"
+      ]
+    },
+    "Submit an Extension…" : {
+      "comments" : [
+        "Menu item to open the extension contributing guide"
+      ]
+    },
+    "Suggest while typing" : {
+      "comments" : [
+        "Whether to suggest while typing"
+      ]
+    },
+    "System" : {
+      "comments" : [
+        "Follow the system appearance"
+      ]
+    },
+    "System Default" : {
+      "comments" : [
+        "System default font name"
+      ]
+    },
+    "System Mono" : {
+      "comments" : [
+        "System mono font name"
+      ]
+    },
+    "System Rounded" : {
+      "comments" : [
+        "System rounded font name"
+      ]
+    },
+    "System Serif" : {
+      "comments" : [
+        "System serif font name"
+      ]
+    },
+    "Tab Key:" : {
+      "comments" : [
+        "Label for tab key behavior settings"
+      ]
+    },
+    "Tabbing Mode:" : {
+      "comments" : [
+        "Label for window tabbing mode settings"
+      ]
+    },
+    "Table" : {
+      "comments" : [
+        "Toolbar item to insert table"
+      ]
+    },
+    "Table of Contents" : {
+      "comments" : [
+        "Toolbar item to show table of contents"
+      ]
+    },
+    "Text Encoding:" : {
+      "comments" : [
+        "Label for save panel accessory view"
+      ]
+    },
+    "Text Format" : {
+      "comments" : [
+        "Toolbar item to use text format menu"
+      ]
+    },
+    "The extension couldn’t be downloaded or verified." : {
+      "comments" : [
+        "Message for a failed extension installation"
+      ]
+    },
+    "The extension files or configuration couldn’t be saved." : {
+      "comments" : [
+        "Error when saving an extension or its configuration fails"
+      ]
+    },
+    "The update will be applied the next time MarkEdit launches." : {
+      "comments" : [
+        "Message for a downloaded update waiting to be installed"
+      ]
+    },
+    "Themes" : {
+      "comments" : [
+        "Theme section of the extension manager"
+      ]
+    },
+    "This action cannot be undone." : {
+      "comments" : [
+        "Alert message for cannot undo"
+      ]
+    },
+    "This extension requires MarkEdit %@ or later." : {
+      "comments" : [
+        "Error (format) when an extension needs a newer app version"
+      ]
+    },
+    "This release requires macOS %@ or later and cannot be installed without upgrading your operating system." : {
+      "comments" : [
+        "Message for minimum required OS version"
+      ]
+    },
+    "This removes the installed file." : {
+      "comments" : [
+        "Message shown when confirming an extension uninstall"
+      ]
+    },
+    "Tight" : {
+      "comments" : [
+        "Tight line spacing"
+      ]
+    },
+    "Toggle List" : {
+      "comments" : [
+        "Toolbar item to toggle bullet list"
+      ]
+    },
+    "Toolbar Mode:" : {
+      "comments" : [
+        "Label for window toolbar mode"
+      ]
+    },
+    "Trailing" : {
+      "comments" : [
+        "Show trailing invisibles"
+      ]
+    },
+    "Trim trailing whitespace" : {
+      "comments" : [
+        "Option for trimming trailing whitespaces"
+      ]
+    },
+    "Turn off to keep the extension installed but inactive" : {
+      "comments" : [
+        "Tooltip explaining the enable switch"
+      ]
+    },
+    "Unavailable Bookmark %d" : {
+      "comments" : [
+        "Title for an unresolvable bookmark, numbered by its position"
+      ]
+    },
+    "Unfold" : {
+      "comments" : [
+        "Phrase used in CodeMirror to unfold a piece of text"
+      ]
+    },
+    "Unfold Line" : {
+      "comments" : [
+        "Phrase used in CodeMirror to unfold a line"
+      ]
+    },
+    "Unfolded Lines" : {
+      "comments" : [
+        "Phrase used in CodeMirror to indicate unfolded lines"
+      ]
+    },
+    "Uninstall" : {
+      "comments" : [
+        "Button title to uninstall an extension"
+      ]
+    },
+    "Uninstall “%@”?" : {
+      "comments" : [
+        "Title (format) to confirm uninstalling an extension"
+      ]
+    },
+    "Update" : {
+      "comments" : [
+        "Button title to install extension updates"
+      ]
+    },
+    "Update All" : {
+      "comments" : [
+        "Menu item to update all extensions with available updates"
+      ]
+    },
+    "Update Automatically" : {
+      "comments" : [
+        "Update behavior: update automatically"
+      ]
+    },
+    "Update Behavior" : {
+      "comments" : [
+        "Submenu title for how the app handles extension updates, from never checking to fully automatic"
+      ]
+    },
+    "Update Now" : {
+      "comments" : [
+        "Title for the \"Update Now\" button"
+      ]
+    },
+    "Update to %@" : {
+      "comments" : [
+        "Button title (format) to update an extension to a version"
+      ]
+    },
+    "Updates" : {
+      "comments" : [
+        "Extension manager mode: installed extensions filtered to those with available updates"
+      ]
+    },
+    "Updating…" : {
+      "comments" : [
+        "State shown while extensions are being updated"
+      ]
+    },
+    "Utilities" : {
+      "comments" : [
+        "Extension group for other tools"
+      ]
+    },
+    "View Release Details…" : {
+      "comments" : [
+        "Menu title that brings up the update dialog, where the release notes and actions live"
+      ]
+    },
+    "View Release Page" : {
+      "comments" : [
+        "Title for the \"View Release Page\" button",
+        "Button in the release notes popover to open the release page"
+      ]
+    },
+    "What’s New" : {
+      "comments" : [
+        "Button revealing an extension's latest release notes in a popover"
+      ]
+    },
+    "What’s new in %@" : {
+      "comments" : [
+        "Title for the release notes of an installed or staged update"
+      ]
+    },
+    "Whole Word" : {
+      "comments" : [
+        "Toggle whole word search"
+      ]
+    },
+    "Window" : {
+      "comments" : [
+        "Window title for window settings"
+      ]
+    },
+    "Window Restoration:" : {
+      "comments" : [
+        "Label for window restoration options"
+      ]
+    },
+    "Windows (CRLF)" : {
+      "comments" : [
+        "Line endings used on Windows"
+      ]
+    },
+    "Words" : {
+      "comments" : [
+        "Statistics label: count words"
+      ]
+    },
+    "Words in document" : {
+      "comments" : [
+        "Option for words in documents suggestion"
+      ]
+    },
+    "Wrap lines to editor width" : {
+      "comments" : [
+        "Explanation for line wrapping option"
+      ]
+    },
+    "Writing & Review" : {
+      "comments" : [
+        "Extension group for writing and reviewing"
+      ]
+    },
+    "Wrong file extension for type “%@”, use “.%@” instead." : {
+      "comments" : [
+        "Script save error when the path extension does not match the output type"
+      ]
+    },
+    "You’re up-to-date!" : {
+      "comments" : [
+        "Title for the up-to-date info"
+      ]
+    },
+    "macOS / Unix (LF)" : {
+      "comments" : [
+        "Line endings used on macOS and Unix"
+      ]
+    },
+    "title" : {
+      "comments" : [
+        "Default title used for link insertion"
+      ]
+    },
+    "↑  %@ is ready" : {
+      "comments" : [
+        "Menu title format for a downloaded update waiting to be installed"
+      ]
+    },
+    "↑  Update to %@" : {
+      "comments" : [
+        "Menu title format for a new version available"
+      ]
+    },
+    "⌘-click to follow" : {
+      "comments" : [
+        "Tooltip for links"
+      ]
+    },
+    "⌘-click to toggle todo" : {
+      "comments" : [
+        "Tooltip for tasks"
+      ]
+    }
   },
   "menu" : {
-    "Edit" : [
-      "5QF-Oa-p0T.title",
-      "W48-6f-4Dl.title"
-    ],
-    "Edit > Commands" : [
-      "9un-8n-UQZ.title",
-      "tqa-Ue-2Ms.title"
-    ],
-    "Edit > Commands > Copy Line Down" : [
-      "U9S-1R-P8I.title"
-    ],
-    "Edit > Commands > Copy Line Up" : [
-      "pTm-hL-bI5.title"
-    ],
-    "Edit > Commands > Expand Selection" : [
-      "R9C-UY-Nnm.title"
-    ],
-    "Edit > Commands > Go Back" : [
-      "gHK-tW-hmK.title"
-    ],
-    "Edit > Commands > Go Forward" : [
-      "XUq-5x-gZk.title"
-    ],
-    "Edit > Commands > Indent Less" : [
-      "w9R-Kp-jCa.title"
-    ],
-    "Edit > Commands > Indent More" : [
-      "uHE-Ma-KIM.title"
-    ],
-    "Edit > Commands > Move Line Down" : [
-      "arb-IC-voG.title"
-    ],
-    "Edit > Commands > Move Line Up" : [
-      "k8z-Oj-5dp.title"
-    ],
-    "Edit > Commands > Select Line" : [
-      "InE-bU-3FX.title"
-    ],
-    "Edit > Commands > Shrink Selection" : [
-      "tRc-n8-cdB.title"
-    ],
-    "Edit > Commands > Toggle Block Comment" : [
-      "OB4-Cz-Y5L.title"
-    ],
-    "Edit > Commands > Toggle Line Comment" : [
-      "P57-5f-z5e.title"
-    ],
-    "Edit > Complete" : [
-      "My7-8t-jlU.title"
-    ],
-    "Edit > Copy" : [
-      "x3v-GG-iWU.title"
-    ],
-    "Edit > Cut" : [
-      "uRl-iY-unG.title"
-    ],
-    "Edit > Delete" : [
-      "pa3-QI-u2k.title"
-    ],
-    "Edit > Find" : [
-      "1b7-l0-nxx.title",
-      "4EN-yA-p0u.title"
-    ],
-    "Edit > Find > Find Next" : [
-      "q09-fT-Sye.title"
-    ],
-    "Edit > Find > Find Previous" : [
-      "OwM-mh-QMV.title"
-    ],
-    "Edit > Find > Find and Replace…" : [
-      "YEy-JH-Tfz.title"
-    ],
-    "Edit > Find > Find…" : [
-      "Xz5-n4-O0W.title"
-    ],
-    "Edit > Find > Jump to Selection" : [
-      "S0p-oC-mLd.title"
-    ],
-    "Edit > Find > Select All Occurrences" : [
-      "zsS-up-p9L.title"
-    ],
-    "Edit > Find > Select Next Occurrence" : [
-      "VIj-UD-bGA.title"
-    ],
-    "Edit > Find > Use Selection for Find" : [
-      "buJ-ug-pKt.title"
-    ],
-    "Edit > Font" : [
-      "VwK-Nx-wgD.title",
-      "enN-sJ-W90.title"
-    ],
-    "Edit > Font > Bigger" : [
-      "ErA-Lh-vDf.title"
-    ],
-    "Edit > Font > Reset to Default" : [
-      "Ghc-zK-wBC.title"
-    ],
-    "Edit > Font > Smaller" : [
-      "crU-NP-BJu.title"
-    ],
-    "Edit > Go to Line…" : [
-      "wBj-kZ-XmW.title"
-    ],
-    "Edit > Paste" : [
-      "gVA-U4-sdL.title"
-    ],
-    "Edit > Read Only Mode" : [
-      "ex0-rS-Zlm.title"
-    ],
-    "Edit > Redo" : [
-      "6dh-zS-Vam.title"
-    ],
-    "Edit > Select All" : [
-      "Ruw-6m-B2m.title"
-    ],
-    "Edit > Speech" : [
-      "3rS-ZA-NoH.title",
-      "xrE-MZ-jX0.title"
-    ],
-    "Edit > Speech > Start Speaking" : [
-      "Ynk-f8-cLZ.title"
-    ],
-    "Edit > Speech > Stop Speaking" : [
-      "Oyz-dy-DGm.title"
-    ],
-    "Edit > Spelling" : [
-      "3IN-sU-3Bg.title"
-    ],
-    "Edit > Spelling and Grammar" : [
-      "Dv1-io-Yv7.title"
-    ],
-    "Edit > Spelling and Grammar > Check Document Now" : [
-      "hz2-CU-CR7.title"
-    ],
-    "Edit > Spelling and Grammar > Check Grammar With Spelling" : [
-      "mK6-2p-4JG.title"
-    ],
-    "Edit > Spelling and Grammar > Check Spelling While Typing" : [
-      "rbD-Rh-wIN.title"
-    ],
-    "Edit > Spelling and Grammar > Correct Spelling Automatically" : [
-      "78Y-hA-62v.title"
-    ],
-    "Edit > Spelling and Grammar > Show Spelling and Grammar" : [
-      "HFo-cy-zxI.title"
-    ],
-    "Edit > Statistics" : [
-      "Bvk-zs-CQB.title"
-    ],
-    "Edit > Substitutions" : [
-      "9ic-FL-obx.title",
-      "FeM-D8-WVr.title"
-    ],
-    "Edit > Substitutions > Show Substitutions" : [
-      "z6F-FW-3nz.title"
-    ],
-    "Edit > Substitutions > Smart Copy/Paste" : [
-      "9yt-4B-nSM.title"
-    ],
-    "Edit > Substitutions > Smart Dashes" : [
-      "rgM-f4-ycn.title"
-    ],
-    "Edit > Substitutions > Smart Links" : [
-      "cwL-P1-jid.title"
-    ],
-    "Edit > Substitutions > Smart Quotes" : [
-      "hQb-2v-fYv.title"
-    ],
-    "Edit > Substitutions > Text Replacement" : [
-      "HFQ-gK-NFA.title"
-    ],
-    "Edit > Table of Contents" : [
-      "BxI-nv-Xa5.title",
-      "REb-f5-kpc.title"
-    ],
-    "Edit > Table of Contents > Open Menu" : [
-      "IPm-0a-pwK.title"
-    ],
-    "Edit > Table of Contents > Select Next Section" : [
-      "ZM6-yO-uqe.title"
-    ],
-    "Edit > Table of Contents > Select Previous Section" : [
-      "Gbu-oy-t2b.title"
-    ],
-    "Edit > Transformations" : [
-      "2oI-Rn-ZJC.title",
-      "c8a-y6-VQd.title"
-    ],
-    "Edit > Transformations > Capitalize" : [
-      "UEZ-Bs-lqG.title"
-    ],
-    "Edit > Transformations > Make Lower Case" : [
-      "d9M-CD-aMd.title"
-    ],
-    "Edit > Transformations > Make Upper Case" : [
-      "vmV-6d-7jI.title"
-    ],
-    "Edit > Typewriter Mode" : [
-      "Cvo-jv-iDg.title"
-    ],
-    "Edit > Undo" : [
-      "dRJ-4n-Yzg.title"
-    ],
-    "Extensions" : [
-      "mGH-Xd-vai.title",
-      "nkD-z6-yjV.title"
-    ],
-    "Extensions > Customization Guide" : [
-      "jNi-CL-4bf.title"
-    ],
-    "Extensions > Manage Extensions…" : [
-      "MgE-xt-001.title"
-    ],
-    "Extensions > Open Documents Folder" : [
-      "fyH-S9-f9N.title"
-    ],
-    "File" : [
-      "bib-Uj-vzu.title",
-      "dMs-cI-mzQ.title"
-    ],
-    "File > Bookmarks" : [
-      "bkm-Mn-001.title",
-      "j7w-ok-RLg.title"
-    ],
-    "File > Close" : [
-      "DVo-aG-piG.title"
-    ],
-    "File > Copy Pandoc Command" : [
-      "53x-nK-wnX.title",
-      "QZC-LS-WMo.title"
-    ],
-    "File > Copy Pandoc Command > Export to EPUB" : [
-      "ORv-QM-Kju.title"
-    ],
-    "File > Copy Pandoc Command > Export to HTML" : [
-      "iIq-nl-rwB.title"
-    ],
-    "File > Copy Pandoc Command > Export to PDF" : [
-      "oc0-ce-Yrd.title"
-    ],
-    "File > Copy Pandoc Command > Export to RTF" : [
-      "QVA-GW-ruk.title"
-    ],
-    "File > Copy Pandoc Command > Export to Word Docx" : [
-      "Ukm-Sm-nrt.title"
-    ],
-    "File > Copy Pandoc Command > Learn More…" : [
-      "yv7-Am-Rb2.title"
-    ],
-    "File > Copy Path" : [
-      "5HO-Fv-Q1j.title",
-      "jv9-dC-jQp.title"
-    ],
-    "File > Copy Path > File Path" : [
-      "BxS-9Q-HQd.title"
-    ],
-    "File > Copy Path > Folder Path" : [
-      "zVr-EF-hMY.title"
-    ],
-    "File > Line Endings" : [
-      "7eH-ja-yIc.title",
-      "EEg-eg-6lJ.title"
-    ],
-    "File > Line Endings > Classic Mac OS (CR)" : [
-      "ANU-wC-fmd.title"
-    ],
-    "File > Line Endings > Windows (CRLF)" : [
-      "mc2-DH-5Iy.title"
-    ],
-    "File > Line Endings > macOS / Unix (LF)" : [
-      "qOk-v8-kKx.title"
-    ],
-    "File > New" : [
-      "Was-JA-tGl.title"
-    ],
-    "File > New File from Clipboard" : [
-      "0NS-5A-glR.title"
-    ],
-    "File > New Tab" : [
-      "dHZ-CH-KLC.title"
-    ],
-    "File > Open In…" : [
-      "GdB-IP-6C8.title",
-      "Tuy-2U-frg.title"
-    ],
-    "File > Open Recent" : [
-      "oas-Oc-fiZ.title",
-      "tXI-mr-wws.title"
-    ],
-    "File > Open Recent > Clear Menu" : [
-      "vNY-rz-j42.title"
-    ],
-    "File > Open…" : [
-      "IAo-SY-fd9.title"
-    ],
-    "File > Page Setup…" : [
-      "qIS-W8-SiK.title"
-    ],
-    "File > Print…" : [
-      "aTl-1u-JFS.title"
-    ],
-    "File > Purge History Versions" : [
-      "Rjg-ZG-COT.title",
-      "yfL-ea-k7X.title"
-    ],
-    "File > Purge History Versions > All Local Versions" : [
-      "EoI-17-lrY.title"
-    ],
-    "File > Purge History Versions > Keep Up to 100 Versions" : [
-      "BlA-2z-1dH.title"
-    ],
-    "File > Purge History Versions > Keep Up to 50 Versions" : [
-      "vbS-fI-FfG.title"
-    ],
-    "File > Purge History Versions > Last Edited 1 Month Ago" : [
-      "yOb-Z8-aCk.title"
-    ],
-    "File > Purge History Versions > Last Edited 1 Year Ago" : [
-      "PNm-e0-aoZ.title"
-    ],
-    "File > Purge History Versions > Last Edited 2 Weeks Ago" : [
-      "B2E-9g-fPK.title"
-    ],
-    "File > Purge History Versions > Last Edited 3 Months Ago" : [
-      "2CK-gf-sE8.title"
-    ],
-    "File > Purge History Versions > Last Edited 6 Months Ago" : [
-      "hLx-6U-DoY.title"
-    ],
-    "File > Quick Search…" : [
-      "OQ1-op-enQ.title"
-    ],
-    "File > Reopen Closed Tab" : [
-      "rct-Cm-ShT.title"
-    ],
-    "File > Reopen with Encoding" : [
-      "XQw-pS-pD7.title",
-      "sPG-vJ-QST.title"
-    ],
-    "File > Reveal in Finder" : [
-      "gwQ-Vq-avP.title"
-    ],
-    "File > Revert to Saved" : [
-      "KaW-ft-85H.title"
-    ],
-    "File > Save All" : [
-      "5W0-LW-fUP.title"
-    ],
-    "File > Save As…" : [
-      "Bw7-FT-i3A.title"
-    ],
-    "File > Save…" : [
-      "pxx-59-PXV.title"
-    ],
-    "Format" : [
-      "lVU-H3-VpV.title",
-      "yy7-cF-JbT.title"
-    ],
-    "Format > Bold" : [
-      "WAq-55-Lug.title"
-    ],
-    "Format > Code" : [
-      "Ibb-aP-jnQ.title"
-    ],
-    "Format > Code Block" : [
-      "QOM-rI-Bxj.title"
-    ],
-    "Format > Headers" : [
-      "5Zc-N5-YRN.title",
-      "z5V-GU-gP0.title"
-    ],
-    "Format > Headers > Heading 1" : [
-      "kMr-G4-Kek.title"
-    ],
-    "Format > Headers > Heading 2" : [
-      "Rpw-oR-sIY.title"
-    ],
-    "Format > Headers > Heading 3" : [
-      "BCM-0i-fPP.title"
-    ],
-    "Format > Headers > Heading 4" : [
-      "P4a-Ym-fhL.title"
-    ],
-    "Format > Headers > Heading 5" : [
-      "toe-mI-2pC.title"
-    ],
-    "Format > Headers > Heading 6" : [
-      "gfx-t1-1ED.title"
-    ],
-    "Format > Horizontal Rule" : [
-      "P3N-ql-hAd.title"
-    ],
-    "Format > Insert Image" : [
-      "N2l-0X-yEw.title"
-    ],
-    "Format > Insert Link" : [
-      "BLl-I2-80X.title"
-    ],
-    "Format > Italic" : [
-      "K67-Wt-aYF.title"
-    ],
-    "Format > List" : [
-      "ANX-uP-CA4.title"
-    ],
-    "Format > Math" : [
-      "wIF-eb-cez.title"
-    ],
-    "Format > Math Block" : [
-      "Sqc-7N-3lD.title"
-    ],
-    "Format > Ordered List" : [
-      "vhv-qY-5Gc.title"
-    ],
-    "Format > Quote" : [
-      "8CK-gi-aLX.title"
-    ],
-    "Format > Strikethrough" : [
-      "z7z-Qk-jsC.title"
-    ],
-    "Format > Table" : [
-      "ET1-7i-3N1.title"
-    ],
-    "Format > Todo" : [
-      "DZc-Ee-Asp.title"
-    ],
-    "Help" : [
-      "F2S-fz-NVQ.title",
-      "wpr-3q-Mcd.title"
-    ],
-    "Help > Issue Tracker" : [
-      "uKp-pC-7O6.title"
-    ],
-    "Help > MarkEdit Help" : [
-      "FKE-Sm-Kum.title"
-    ],
-    "Help > Version History" : [
-      "0DE-Av-fBj.title"
-    ],
-    "Main Menu" : [
-      "AYu-sK-qS6.title"
-    ],
-    "MarkEdit" : [
-      "1Xt-HY-uBw.title",
-      "uQy-DD-JDr.title"
-    ],
-    "MarkEdit > About MarkEdit" : [
-      "5kV-Vb-QxS.title"
-    ],
-    "MarkEdit > Check for Updates…" : [
-      "s40-D9-CoM.title"
-    ],
-    "MarkEdit > Developer" : [
-      "KrK-C3-Ckx.title",
-      "qjf-Yo-EMd.title"
-    ],
-    "MarkEdit > Developer > Add Bookmarks…" : [
-      "hw9-Pl-u8s.title"
-    ],
-    "MarkEdit > Developer > Development Guide" : [
-      "aSl-kC-hp8.title"
-    ],
-    "MarkEdit > Developer > Inspect Element" : [
-      "WbI-eI-YNA.title"
-    ],
-    "MarkEdit > Developer > Launch Safe Mode" : [
-      "zSM-YV-rGb.title"
-    ],
-    "MarkEdit > Developer > Open Documents Folder" : [
-      "WAg-qh-q9G.title"
-    ],
-    "MarkEdit > Hide MarkEdit" : [
-      "Olw-nP-bQN.title"
-    ],
-    "MarkEdit > Hide Others" : [
-      "Vdr-fp-XzO.title"
-    ],
-    "MarkEdit > Quit MarkEdit" : [
-      "4sb-4s-VLi.title"
-    ],
-    "MarkEdit > Services" : [
-      "NMo-om-nkz.title",
-      "hz9-B4-Xy5.title"
-    ],
-    "MarkEdit > Settings…" : [
-      "BOF-NM-1cW.title"
-    ],
-    "MarkEdit > Show All" : [
-      "Kd2-mp-pUS.title"
-    ],
-    "View" : [
-      "H8h-7b-M4v.title",
-      "HyV-fh-RgO.title"
-    ],
-    "View > Actual Size" : [
-      "Sqh-CT-2fi.title"
-    ],
-    "View > Customize Toolbar…" : [
-      "1UK-8n-QPP.title"
-    ],
-    "View > Enter Full Screen" : [
-      "4J7-dP-txa.title"
-    ],
-    "View > Zoom In" : [
-      "oTO-fv-8dv.title"
-    ],
-    "View > Zoom Out" : [
-      "i0b-gh-V2Y.title"
-    ],
-    "Window" : [
-      "Td7-aD-5lo.title",
-      "aUF-d1-5bR.title"
-    ],
-    "Window > Bring All to Front" : [
-      "LE2-aR-0XJ.title"
-    ],
-    "Window > Float on Top" : [
-      "0C5-FE-fvI.title"
-    ],
-    "Window > Minimize" : [
-      "OY7-WF-poV.title"
-    ],
-    "Window > Zoom" : [
-      "R4o-n2-Eq4.title"
-    ],
-    "[Update] > Update Behavior…" : [
-      "Jxm-Gq-txn.title"
-    ]
+    "Edit" : {
+      "comments" : [],
+      "ids" : [
+        "5QF-Oa-p0T.title",
+        "W48-6f-4Dl.title"
+      ]
+    },
+    "Edit > Commands" : {
+      "comments" : [],
+      "ids" : [
+        "9un-8n-UQZ.title",
+        "tqa-Ue-2Ms.title"
+      ]
+    },
+    "Edit > Commands > Copy Line Down" : {
+      "comments" : [],
+      "ids" : [
+        "U9S-1R-P8I.title"
+      ]
+    },
+    "Edit > Commands > Copy Line Up" : {
+      "comments" : [],
+      "ids" : [
+        "pTm-hL-bI5.title"
+      ]
+    },
+    "Edit > Commands > Expand Selection" : {
+      "comments" : [],
+      "ids" : [
+        "R9C-UY-Nnm.title"
+      ]
+    },
+    "Edit > Commands > Go Back" : {
+      "comments" : [
+        "Return to the cursor position or selection saved before a jump in this document. This is navigation, not Undo."
+      ],
+      "ids" : [
+        "gHK-tW-hmK.title"
+      ]
+    },
+    "Edit > Commands > Go Forward" : {
+      "comments" : [
+        "Return to the position you left with Go Back. This does not redo an edit."
+      ],
+      "ids" : [
+        "XUq-5x-gZk.title"
+      ]
+    },
+    "Edit > Commands > Indent Less" : {
+      "comments" : [],
+      "ids" : [
+        "w9R-Kp-jCa.title"
+      ]
+    },
+    "Edit > Commands > Indent More" : {
+      "comments" : [],
+      "ids" : [
+        "uHE-Ma-KIM.title"
+      ]
+    },
+    "Edit > Commands > Move Line Down" : {
+      "comments" : [],
+      "ids" : [
+        "arb-IC-voG.title"
+      ]
+    },
+    "Edit > Commands > Move Line Up" : {
+      "comments" : [],
+      "ids" : [
+        "k8z-Oj-5dp.title"
+      ]
+    },
+    "Edit > Commands > Select Line" : {
+      "comments" : [],
+      "ids" : [
+        "InE-bU-3FX.title"
+      ]
+    },
+    "Edit > Commands > Shrink Selection" : {
+      "comments" : [],
+      "ids" : [
+        "tRc-n8-cdB.title"
+      ]
+    },
+    "Edit > Commands > Toggle Block Comment" : {
+      "comments" : [],
+      "ids" : [
+        "OB4-Cz-Y5L.title"
+      ]
+    },
+    "Edit > Commands > Toggle Line Comment" : {
+      "comments" : [],
+      "ids" : [
+        "P57-5f-z5e.title"
+      ]
+    },
+    "Edit > Complete" : {
+      "comments" : [],
+      "ids" : [
+        "My7-8t-jlU.title"
+      ]
+    },
+    "Edit > Copy" : {
+      "comments" : [],
+      "ids" : [
+        "x3v-GG-iWU.title"
+      ]
+    },
+    "Edit > Cut" : {
+      "comments" : [],
+      "ids" : [
+        "uRl-iY-unG.title"
+      ]
+    },
+    "Edit > Delete" : {
+      "comments" : [],
+      "ids" : [
+        "pa3-QI-u2k.title"
+      ]
+    },
+    "Edit > Find" : {
+      "comments" : [],
+      "ids" : [
+        "1b7-l0-nxx.title",
+        "4EN-yA-p0u.title"
+      ]
+    },
+    "Edit > Find > Find Next" : {
+      "comments" : [],
+      "ids" : [
+        "q09-fT-Sye.title"
+      ]
+    },
+    "Edit > Find > Find Previous" : {
+      "comments" : [],
+      "ids" : [
+        "OwM-mh-QMV.title"
+      ]
+    },
+    "Edit > Find > Find and Replace…" : {
+      "comments" : [],
+      "ids" : [
+        "YEy-JH-Tfz.title"
+      ]
+    },
+    "Edit > Find > Find…" : {
+      "comments" : [],
+      "ids" : [
+        "Xz5-n4-O0W.title"
+      ]
+    },
+    "Edit > Find > Jump to Selection" : {
+      "comments" : [],
+      "ids" : [
+        "S0p-oC-mLd.title"
+      ]
+    },
+    "Edit > Find > Select All Occurrences" : {
+      "comments" : [],
+      "ids" : [
+        "zsS-up-p9L.title"
+      ]
+    },
+    "Edit > Find > Select Next Occurrence" : {
+      "comments" : [],
+      "ids" : [
+        "VIj-UD-bGA.title"
+      ]
+    },
+    "Edit > Find > Use Selection for Find" : {
+      "comments" : [],
+      "ids" : [
+        "buJ-ug-pKt.title"
+      ]
+    },
+    "Edit > Font" : {
+      "comments" : [],
+      "ids" : [
+        "VwK-Nx-wgD.title",
+        "enN-sJ-W90.title"
+      ]
+    },
+    "Edit > Font > Bigger" : {
+      "comments" : [
+        "Increase the editor's font size. Use a different term from View > Zoom In."
+      ],
+      "ids" : [
+        "ErA-Lh-vDf.title"
+      ]
+    },
+    "Edit > Font > Reset to Default" : {
+      "comments" : [
+        "Restore the default font size, not the font family or the view magnification."
+      ],
+      "ids" : [
+        "Ghc-zK-wBC.title"
+      ]
+    },
+    "Edit > Font > Smaller" : {
+      "comments" : [
+        "Decrease the editor's font size. Pair with Bigger."
+      ],
+      "ids" : [
+        "crU-NP-BJu.title"
+      ]
+    },
+    "Edit > Go to Line…" : {
+      "comments" : [],
+      "ids" : [
+        "wBj-kZ-XmW.title"
+      ]
+    },
+    "Edit > Paste" : {
+      "comments" : [],
+      "ids" : [
+        "gVA-U4-sdL.title"
+      ]
+    },
+    "Edit > Read Only Mode" : {
+      "comments" : [
+        "Prevent editing in the editor without changing the file's permissions."
+      ],
+      "ids" : [
+        "ex0-rS-Zlm.title"
+      ]
+    },
+    "Edit > Redo" : {
+      "comments" : [],
+      "ids" : [
+        "6dh-zS-Vam.title"
+      ]
+    },
+    "Edit > Select All" : {
+      "comments" : [],
+      "ids" : [
+        "Ruw-6m-B2m.title"
+      ]
+    },
+    "Edit > Speech" : {
+      "comments" : [],
+      "ids" : [
+        "3rS-ZA-NoH.title",
+        "xrE-MZ-jX0.title"
+      ]
+    },
+    "Edit > Speech > Start Speaking" : {
+      "comments" : [],
+      "ids" : [
+        "Ynk-f8-cLZ.title"
+      ]
+    },
+    "Edit > Speech > Stop Speaking" : {
+      "comments" : [],
+      "ids" : [
+        "Oyz-dy-DGm.title"
+      ]
+    },
+    "Edit > Spelling" : {
+      "comments" : [
+        "Short title of the submenu opened by Spelling and Grammar. Both titles are needed."
+      ],
+      "ids" : [
+        "3IN-sU-3Bg.title"
+      ]
+    },
+    "Edit > Spelling and Grammar" : {
+      "comments" : [],
+      "ids" : [
+        "Dv1-io-Yv7.title"
+      ]
+    },
+    "Edit > Spelling and Grammar > Check Document Now" : {
+      "comments" : [],
+      "ids" : [
+        "hz2-CU-CR7.title"
+      ]
+    },
+    "Edit > Spelling and Grammar > Check Grammar With Spelling" : {
+      "comments" : [],
+      "ids" : [
+        "mK6-2p-4JG.title"
+      ]
+    },
+    "Edit > Spelling and Grammar > Check Spelling While Typing" : {
+      "comments" : [],
+      "ids" : [
+        "rbD-Rh-wIN.title"
+      ]
+    },
+    "Edit > Spelling and Grammar > Correct Spelling Automatically" : {
+      "comments" : [],
+      "ids" : [
+        "78Y-hA-62v.title"
+      ]
+    },
+    "Edit > Spelling and Grammar > Show Spelling and Grammar" : {
+      "comments" : [],
+      "ids" : [
+        "HFo-cy-zxI.title"
+      ]
+    },
+    "Edit > Statistics" : {
+      "comments" : [],
+      "ids" : [
+        "Bvk-zs-CQB.title"
+      ]
+    },
+    "Edit > Substitutions" : {
+      "comments" : [],
+      "ids" : [
+        "9ic-FL-obx.title",
+        "FeM-D8-WVr.title"
+      ]
+    },
+    "Edit > Substitutions > Show Substitutions" : {
+      "comments" : [],
+      "ids" : [
+        "z6F-FW-3nz.title"
+      ]
+    },
+    "Edit > Substitutions > Smart Copy/Paste" : {
+      "comments" : [],
+      "ids" : [
+        "9yt-4B-nSM.title"
+      ]
+    },
+    "Edit > Substitutions > Smart Dashes" : {
+      "comments" : [],
+      "ids" : [
+        "rgM-f4-ycn.title"
+      ]
+    },
+    "Edit > Substitutions > Smart Links" : {
+      "comments" : [],
+      "ids" : [
+        "cwL-P1-jid.title"
+      ]
+    },
+    "Edit > Substitutions > Smart Quotes" : {
+      "comments" : [],
+      "ids" : [
+        "hQb-2v-fYv.title"
+      ]
+    },
+    "Edit > Substitutions > Text Replacement" : {
+      "comments" : [],
+      "ids" : [
+        "HFQ-gK-NFA.title"
+      ]
+    },
+    "Edit > Table of Contents" : {
+      "comments" : [],
+      "ids" : [
+        "BxI-nv-Xa5.title",
+        "REb-f5-kpc.title"
+      ]
+    },
+    "Edit > Table of Contents > Open Menu" : {
+      "comments" : [],
+      "ids" : [
+        "IPm-0a-pwK.title"
+      ]
+    },
+    "Edit > Table of Contents > Select Next Section" : {
+      "comments" : [
+        "Move the cursor to the next heading. The section's text is not highlighted."
+      ],
+      "ids" : [
+        "ZM6-yO-uqe.title"
+      ]
+    },
+    "Edit > Table of Contents > Select Previous Section" : {
+      "comments" : [
+        "Jump back to a heading. From inside a section, the first jump goes to its own heading."
+      ],
+      "ids" : [
+        "Gbu-oy-t2b.title"
+      ]
+    },
+    "Edit > Transformations" : {
+      "comments" : [],
+      "ids" : [
+        "2oI-Rn-ZJC.title",
+        "c8a-y6-VQd.title"
+      ]
+    },
+    "Edit > Transformations > Capitalize" : {
+      "comments" : [],
+      "ids" : [
+        "UEZ-Bs-lqG.title"
+      ]
+    },
+    "Edit > Transformations > Make Lower Case" : {
+      "comments" : [],
+      "ids" : [
+        "d9M-CD-aMd.title"
+      ]
+    },
+    "Edit > Transformations > Make Upper Case" : {
+      "comments" : [],
+      "ids" : [
+        "vmV-6d-7jI.title"
+      ]
+    },
+    "Edit > Typewriter Mode" : {
+      "comments" : [
+        "Keep the active line near the vertical center while typing. This is a scrolling mode, not a typeface."
+      ],
+      "ids" : [
+        "Cvo-jv-iDg.title"
+      ]
+    },
+    "Edit > Undo" : {
+      "comments" : [],
+      "ids" : [
+        "dRJ-4n-Yzg.title"
+      ]
+    },
+    "Extensions" : {
+      "comments" : [],
+      "ids" : [
+        "mGH-Xd-vai.title",
+        "nkD-z6-yjV.title"
+      ]
+    },
+    "Extensions > Customization Guide" : {
+      "comments" : [],
+      "ids" : [
+        "jNi-CL-4bf.title"
+      ]
+    },
+    "Extensions > Manage Extensions…" : {
+      "comments" : [],
+      "ids" : [
+        "MgE-xt-001.title"
+      ]
+    },
+    "Extensions > Open Documents Folder" : {
+      "comments" : [
+        "Open MarkEdit's own Documents folder, where customizations live, not the user's Documents folder."
+      ],
+      "ids" : [
+        "fyH-S9-f9N.title"
+      ]
+    },
+    "File" : {
+      "comments" : [],
+      "ids" : [
+        "bib-Uj-vzu.title",
+        "dMs-cI-mzQ.title"
+      ]
+    },
+    "File > Bookmarks" : {
+      "comments" : [
+        "Files and folders MarkEdit has permission to access, not marked positions in a document."
+      ],
+      "ids" : [
+        "bkm-Mn-001.title",
+        "j7w-ok-RLg.title"
+      ]
+    },
+    "File > Close" : {
+      "comments" : [],
+      "ids" : [
+        "DVo-aG-piG.title"
+      ]
+    },
+    "File > Copy Pandoc Command" : {
+      "comments" : [
+        "The Export to… items copy a Pandoc command and open a terminal. They do not run the export."
+      ],
+      "ids" : [
+        "53x-nK-wnX.title",
+        "QZC-LS-WMo.title"
+      ]
+    },
+    "File > Copy Pandoc Command > Export to EPUB" : {
+      "comments" : [],
+      "ids" : [
+        "ORv-QM-Kju.title"
+      ]
+    },
+    "File > Copy Pandoc Command > Export to HTML" : {
+      "comments" : [],
+      "ids" : [
+        "iIq-nl-rwB.title"
+      ]
+    },
+    "File > Copy Pandoc Command > Export to PDF" : {
+      "comments" : [],
+      "ids" : [
+        "oc0-ce-Yrd.title"
+      ]
+    },
+    "File > Copy Pandoc Command > Export to RTF" : {
+      "comments" : [],
+      "ids" : [
+        "QVA-GW-ruk.title"
+      ]
+    },
+    "File > Copy Pandoc Command > Export to Word Docx" : {
+      "comments" : [],
+      "ids" : [
+        "Ukm-Sm-nrt.title"
+      ]
+    },
+    "File > Copy Pandoc Command > Learn More…" : {
+      "comments" : [],
+      "ids" : [
+        "yv7-Am-Rb2.title"
+      ]
+    },
+    "File > Copy Path" : {
+      "comments" : [],
+      "ids" : [
+        "5HO-Fv-Q1j.title",
+        "jv9-dC-jQp.title"
+      ]
+    },
+    "File > Copy Path > File Path" : {
+      "comments" : [],
+      "ids" : [
+        "BxS-9Q-HQd.title"
+      ]
+    },
+    "File > Copy Path > Folder Path" : {
+      "comments" : [],
+      "ids" : [
+        "zVr-EF-hMY.title"
+      ]
+    },
+    "File > Line Endings" : {
+      "comments" : [],
+      "ids" : [
+        "7eH-ja-yIc.title",
+        "EEg-eg-6lJ.title"
+      ]
+    },
+    "File > Line Endings > Classic Mac OS (CR)" : {
+      "comments" : [],
+      "ids" : [
+        "ANU-wC-fmd.title"
+      ]
+    },
+    "File > Line Endings > Windows (CRLF)" : {
+      "comments" : [],
+      "ids" : [
+        "mc2-DH-5Iy.title"
+      ]
+    },
+    "File > Line Endings > macOS / Unix (LF)" : {
+      "comments" : [],
+      "ids" : [
+        "qOk-v8-kKx.title"
+      ]
+    },
+    "File > New" : {
+      "comments" : [],
+      "ids" : [
+        "Was-JA-tGl.title"
+      ]
+    },
+    "File > New File from Clipboard" : {
+      "comments" : [],
+      "ids" : [
+        "0NS-5A-glR.title"
+      ]
+    },
+    "File > New Tab" : {
+      "comments" : [],
+      "ids" : [
+        "dHZ-CH-KLC.title"
+      ]
+    },
+    "File > Open In…" : {
+      "comments" : [
+        "Choose another app to open the current file, not a folder to browse."
+      ],
+      "ids" : [
+        "GdB-IP-6C8.title",
+        "Tuy-2U-frg.title"
+      ]
+    },
+    "File > Open Recent" : {
+      "comments" : [],
+      "ids" : [
+        "oas-Oc-fiZ.title",
+        "tXI-mr-wws.title"
+      ]
+    },
+    "File > Open Recent > Clear Menu" : {
+      "comments" : [],
+      "ids" : [
+        "vNY-rz-j42.title"
+      ]
+    },
+    "File > Open…" : {
+      "comments" : [],
+      "ids" : [
+        "IAo-SY-fd9.title"
+      ]
+    },
+    "File > Page Setup…" : {
+      "comments" : [],
+      "ids" : [
+        "qIS-W8-SiK.title"
+      ]
+    },
+    "File > Print…" : {
+      "comments" : [],
+      "ids" : [
+        "aTl-1u-JFS.title"
+      ]
+    },
+    "File > Purge History Versions" : {
+      "comments" : [
+        "Delete older saved versions of this document. Last Edited means older than the stated interval. Keep Up to retains the newest versions."
+      ],
+      "ids" : [
+        "Rjg-ZG-COT.title",
+        "yfL-ea-k7X.title"
+      ]
+    },
+    "File > Purge History Versions > All Local Versions" : {
+      "comments" : [],
+      "ids" : [
+        "EoI-17-lrY.title"
+      ]
+    },
+    "File > Purge History Versions > Keep Up to 100 Versions" : {
+      "comments" : [],
+      "ids" : [
+        "BlA-2z-1dH.title"
+      ]
+    },
+    "File > Purge History Versions > Keep Up to 50 Versions" : {
+      "comments" : [],
+      "ids" : [
+        "vbS-fI-FfG.title"
+      ]
+    },
+    "File > Purge History Versions > Last Edited 1 Month Ago" : {
+      "comments" : [],
+      "ids" : [
+        "yOb-Z8-aCk.title"
+      ]
+    },
+    "File > Purge History Versions > Last Edited 1 Year Ago" : {
+      "comments" : [],
+      "ids" : [
+        "PNm-e0-aoZ.title"
+      ]
+    },
+    "File > Purge History Versions > Last Edited 2 Weeks Ago" : {
+      "comments" : [],
+      "ids" : [
+        "B2E-9g-fPK.title"
+      ]
+    },
+    "File > Purge History Versions > Last Edited 3 Months Ago" : {
+      "comments" : [],
+      "ids" : [
+        "2CK-gf-sE8.title"
+      ]
+    },
+    "File > Purge History Versions > Last Edited 6 Months Ago" : {
+      "comments" : [],
+      "ids" : [
+        "hLx-6U-DoY.title"
+      ]
+    },
+    "File > Quick Search…" : {
+      "comments" : [],
+      "ids" : [
+        "OQ1-op-enQ.title"
+      ]
+    },
+    "File > Reopen Closed Tab" : {
+      "comments" : [],
+      "ids" : [
+        "rct-Cm-ShT.title"
+      ]
+    },
+    "File > Reopen with Encoding" : {
+      "comments" : [],
+      "ids" : [
+        "XQw-pS-pD7.title",
+        "sPG-vJ-QST.title"
+      ]
+    },
+    "File > Reveal in Finder" : {
+      "comments" : [],
+      "ids" : [
+        "gwQ-Vq-avP.title"
+      ]
+    },
+    "File > Revert to Saved" : {
+      "comments" : [],
+      "ids" : [
+        "KaW-ft-85H.title"
+      ]
+    },
+    "File > Save All" : {
+      "comments" : [],
+      "ids" : [
+        "5W0-LW-fUP.title"
+      ]
+    },
+    "File > Save As…" : {
+      "comments" : [],
+      "ids" : [
+        "Bw7-FT-i3A.title"
+      ]
+    },
+    "File > Save…" : {
+      "comments" : [],
+      "ids" : [
+        "pxx-59-PXV.title"
+      ]
+    },
+    "Format" : {
+      "comments" : [],
+      "ids" : [
+        "lVU-H3-VpV.title",
+        "yy7-cF-JbT.title"
+      ]
+    },
+    "Format > Bold" : {
+      "comments" : [],
+      "ids" : [
+        "WAq-55-Lug.title"
+      ]
+    },
+    "Format > Code" : {
+      "comments" : [
+        "Toggle inline code marked with backticks. Code Block is a separate command."
+      ],
+      "ids" : [
+        "Ibb-aP-jnQ.title"
+      ]
+    },
+    "Format > Code Block" : {
+      "comments" : [],
+      "ids" : [
+        "QOM-rI-Bxj.title"
+      ]
+    },
+    "Format > Headers" : {
+      "comments" : [
+        "Markdown section headings, levels 1–6, not page headers or table headers."
+      ],
+      "ids" : [
+        "5Zc-N5-YRN.title",
+        "z5V-GU-gP0.title"
+      ]
+    },
+    "Format > Headers > Heading 1" : {
+      "comments" : [],
+      "ids" : [
+        "kMr-G4-Kek.title"
+      ]
+    },
+    "Format > Headers > Heading 2" : {
+      "comments" : [],
+      "ids" : [
+        "Rpw-oR-sIY.title"
+      ]
+    },
+    "Format > Headers > Heading 3" : {
+      "comments" : [],
+      "ids" : [
+        "BCM-0i-fPP.title"
+      ]
+    },
+    "Format > Headers > Heading 4" : {
+      "comments" : [],
+      "ids" : [
+        "P4a-Ym-fhL.title"
+      ]
+    },
+    "Format > Headers > Heading 5" : {
+      "comments" : [],
+      "ids" : [
+        "toe-mI-2pC.title"
+      ]
+    },
+    "Format > Headers > Heading 6" : {
+      "comments" : [],
+      "ids" : [
+        "gfx-t1-1ED.title"
+      ]
+    },
+    "Format > Horizontal Rule" : {
+      "comments" : [],
+      "ids" : [
+        "P3N-ql-hAd.title"
+      ]
+    },
+    "Format > Insert Image" : {
+      "comments" : [],
+      "ids" : [
+        "N2l-0X-yEw.title"
+      ]
+    },
+    "Format > Insert Link" : {
+      "comments" : [],
+      "ids" : [
+        "BLl-I2-80X.title"
+      ]
+    },
+    "Format > Italic" : {
+      "comments" : [],
+      "ids" : [
+        "K67-Wt-aYF.title"
+      ]
+    },
+    "Format > List" : {
+      "comments" : [
+        "Toggle a bulleted list. The toolbar's Toggle List label covers bullets, numbering and tasks."
+      ],
+      "ids" : [
+        "ANX-uP-CA4.title"
+      ]
+    },
+    "Format > Math" : {
+      "comments" : [
+        "Toggle an inline formula such as $x$. Math Block puts a formula on separate lines between $$ delimiters."
+      ],
+      "ids" : [
+        "wIF-eb-cez.title"
+      ]
+    },
+    "Format > Math Block" : {
+      "comments" : [],
+      "ids" : [
+        "Sqc-7N-3lD.title"
+      ]
+    },
+    "Format > Ordered List" : {
+      "comments" : [],
+      "ids" : [
+        "vhv-qY-5Gc.title"
+      ]
+    },
+    "Format > Quote" : {
+      "comments" : [
+        "Toggle a Markdown blockquote (lines beginning with >), not quotation marks."
+      ],
+      "ids" : [
+        "8CK-gi-aLX.title"
+      ]
+    },
+    "Format > Strikethrough" : {
+      "comments" : [],
+      "ids" : [
+        "z7z-Qk-jsC.title"
+      ]
+    },
+    "Format > Table" : {
+      "comments" : [],
+      "ids" : [
+        "ET1-7i-3N1.title"
+      ]
+    },
+    "Format > Todo" : {
+      "comments" : [
+        "Format lines as checkbox tasks, such as - [ ] Buy milk. This is a list style, not a reminders app."
+      ],
+      "ids" : [
+        "DZc-Ee-Asp.title"
+      ]
+    },
+    "Help" : {
+      "comments" : [],
+      "ids" : [
+        "F2S-fz-NVQ.title",
+        "wpr-3q-Mcd.title"
+      ]
+    },
+    "Help > Issue Tracker" : {
+      "comments" : [],
+      "ids" : [
+        "uKp-pC-7O6.title"
+      ]
+    },
+    "Help > MarkEdit Help" : {
+      "comments" : [],
+      "ids" : [
+        "FKE-Sm-Kum.title"
+      ]
+    },
+    "Help > Version History" : {
+      "comments" : [],
+      "ids" : [
+        "0DE-Av-fBj.title"
+      ]
+    },
+    "Main Menu" : {
+      "comments" : [],
+      "ids" : [
+        "AYu-sK-qS6.title"
+      ]
+    },
+    "MarkEdit" : {
+      "comments" : [],
+      "ids" : [
+        "1Xt-HY-uBw.title",
+        "uQy-DD-JDr.title"
+      ]
+    },
+    "MarkEdit > About MarkEdit" : {
+      "comments" : [],
+      "ids" : [
+        "5kV-Vb-QxS.title"
+      ]
+    },
+    "MarkEdit > Check for Updates…" : {
+      "comments" : [],
+      "ids" : [
+        "s40-D9-CoM.title"
+      ]
+    },
+    "MarkEdit > Developer" : {
+      "comments" : [],
+      "ids" : [
+        "KrK-C3-Ckx.title",
+        "qjf-Yo-EMd.title"
+      ]
+    },
+    "MarkEdit > Developer > Add Bookmarks…" : {
+      "comments" : [
+        "Grant MarkEdit ongoing access to selected files or folders. Use the same term as File > Bookmarks."
+      ],
+      "ids" : [
+        "hw9-Pl-u8s.title"
+      ]
+    },
+    "MarkEdit > Developer > Development Guide" : {
+      "comments" : [],
+      "ids" : [
+        "aSl-kC-hp8.title"
+      ]
+    },
+    "MarkEdit > Developer > Inspect Element" : {
+      "comments" : [],
+      "ids" : [
+        "WbI-eI-YNA.title"
+      ]
+    },
+    "MarkEdit > Developer > Launch Safe Mode" : {
+      "comments" : [],
+      "ids" : [
+        "zSM-YV-rGb.title"
+      ]
+    },
+    "MarkEdit > Developer > Open Documents Folder" : {
+      "comments" : [
+        "Same folder as Extensions > Open Documents Folder. Use the same title."
+      ],
+      "ids" : [
+        "WAg-qh-q9G.title"
+      ]
+    },
+    "MarkEdit > Hide MarkEdit" : {
+      "comments" : [],
+      "ids" : [
+        "Olw-nP-bQN.title"
+      ]
+    },
+    "MarkEdit > Hide Others" : {
+      "comments" : [],
+      "ids" : [
+        "Vdr-fp-XzO.title"
+      ]
+    },
+    "MarkEdit > Quit MarkEdit" : {
+      "comments" : [],
+      "ids" : [
+        "4sb-4s-VLi.title"
+      ]
+    },
+    "MarkEdit > Services" : {
+      "comments" : [],
+      "ids" : [
+        "NMo-om-nkz.title",
+        "hz9-B4-Xy5.title"
+      ]
+    },
+    "MarkEdit > Settings…" : {
+      "comments" : [],
+      "ids" : [
+        "BOF-NM-1cW.title"
+      ]
+    },
+    "MarkEdit > Show All" : {
+      "comments" : [],
+      "ids" : [
+        "Kd2-mp-pUS.title"
+      ]
+    },
+    "View" : {
+      "comments" : [],
+      "ids" : [
+        "H8h-7b-M4v.title",
+        "HyV-fh-RgO.title"
+      ]
+    },
+    "View > Actual Size" : {
+      "comments" : [
+        "Reset the editor view to 100% magnification without changing the chosen font size."
+      ],
+      "ids" : [
+        "Sqh-CT-2fi.title"
+      ]
+    },
+    "View > Customize Toolbar…" : {
+      "comments" : [],
+      "ids" : [
+        "1UK-8n-QPP.title"
+      ]
+    },
+    "View > Enter Full Screen" : {
+      "comments" : [],
+      "ids" : [
+        "4J7-dP-txa.title"
+      ]
+    },
+    "View > Zoom In" : {
+      "comments" : [
+        "Magnify the editor view, not just the font. Pair with Zoom Out."
+      ],
+      "ids" : [
+        "oTO-fv-8dv.title"
+      ]
+    },
+    "View > Zoom Out" : {
+      "comments" : [
+        "Reduce the magnification of the editor view. This does not change the font setting."
+      ],
+      "ids" : [
+        "i0b-gh-V2Y.title"
+      ]
+    },
+    "Window" : {
+      "comments" : [],
+      "ids" : [
+        "Td7-aD-5lo.title",
+        "aUF-d1-5bR.title"
+      ]
+    },
+    "Window > Bring All to Front" : {
+      "comments" : [],
+      "ids" : [
+        "LE2-aR-0XJ.title"
+      ]
+    },
+    "Window > Float on Top" : {
+      "comments" : [],
+      "ids" : [
+        "0C5-FE-fvI.title"
+      ]
+    },
+    "Window > Minimize" : {
+      "comments" : [],
+      "ids" : [
+        "OY7-WF-poV.title"
+      ]
+    },
+    "Window > Zoom" : {
+      "comments" : [
+        "Use the standard macOS command for resizing a window, not magnifying its contents."
+      ],
+      "ids" : [
+        "R4o-n2-Eq4.title"
+      ]
+    },
+    "[Update] > Update Behavior…" : {
+      "comments" : [
+        "Open the guide to MarkEdit's update settings. The Update Behavior label in the Extensions window opens a settings submenu instead."
+      ],
+      "ids" : [
+        "Jxm-Gq-txn.title"
+      ]
+    }
   }
 }

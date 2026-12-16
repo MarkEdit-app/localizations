@@ -10,8 +10,17 @@ struct Extraction: Decodable {
 }
 
 struct Reference: Encodable {
-  let labels: [String: [String]]
-  let menu: [String: [String]]
+  struct Label: Encodable {
+    var comments: [String] = []
+  }
+
+  struct MenuItem: Encodable {
+    let comments: [String]
+    var ids: [String] = []
+  }
+
+  let labels: [String: Label]
+  let menu: [String: MenuItem]
 }
 
 struct SyncError: Error, CustomStringConvertible {
@@ -19,7 +28,7 @@ struct SyncError: Error, CustomStringConvertible {
   init(_ text: String) { description = text }
 }
 
-func extractLabels(_ files: [URL]) throws -> [String: [String]] {
+func extractLabels(_ files: [URL]) throws -> [String: Reference.Label] {
   let directory = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString)
   try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: false)
   defer {
@@ -38,7 +47,7 @@ func extractLabels(_ files: [URL]) throws -> [String: [String]] {
     throw SyncError("String extraction failed")
   }
 
-  var labels: [String: [String]] = [:]
+  var labels: [String: Reference.Label] = [:]
   for file in files {
     let name = file.deletingPathExtension().lastPathComponent
     let data = try Data(contentsOf: directory.appendingPathComponent("\(name)-swift.stringsdata"))
@@ -48,14 +57,14 @@ func extractLabels(_ files: [URL]) throws -> [String: [String]] {
     }
 
     for row in rows {
-      labels[row.key, default: []].append(row.comment)
+      labels[row.key, default: .init()].comments.append(row.comment)
     }
   }
 
   return labels
 }
 
-func extractMenu(_ catalog: URL, storyboard: URL) throws -> [String: [String]] {
+func extractMenu(_ catalog: URL, storyboard: URL, notes: [String: String]) throws -> [String: Reference.MenuItem] {
   let data = try Data(contentsOf: catalog)
   guard let source = try JSONSerialization.jsonObject(with: data) as? [String: Any],
         source["sourceLanguage"] as? String == "en",
@@ -65,9 +74,9 @@ func extractMenu(_ catalog: URL, storyboard: URL) throws -> [String: [String]] {
 
   let document = try XMLDocument(contentsOf: storyboard)
   let updateID = try document.nodes(forXPath: "//outlet[@property='mainUpdateItem']/@destination").first?.stringValue
-  var menu: [String: [String]] = [:]
+  var menu: [String: Reference.MenuItem] = [:]
   var owners: [String: String] = [:]
-  for (key, entry) in strings {
+  for (key, entry) in strings.sorted(by: { $0.key < $1.key }) {
     guard entry["shouldTranslate"] as? Bool != false,
           entry["extractionState"] as? String == "extracted_with_value" else {
       continue
@@ -110,14 +119,15 @@ func extractMenu(_ catalog: URL, storyboard: URL) throws -> [String: [String]] {
     }
 
     owners[path] = ownerID
-    menu[path, default: []].append(key)
+    let comments = notes[path].map { [$0] } ?? []
+    menu[path, default: .init(comments: comments)].ids.append(key)
   }
 
   guard !menu.isEmpty else {
     throw SyncError("No eligible menu titles")
   }
 
-  return menu.mapValues { $0.sorted() }
+  return menu
 }
 
 func syncReference() throws {
@@ -149,16 +159,25 @@ func syncReference() throws {
     throw SyncError("Unexpected language pack export inputs")
   }
 
+  let notesURL = URL(fileURLWithPath: #filePath).deletingLastPathComponent()
+    .deletingLastPathComponent().appendingPathComponent("menu-notes.json")
+  let notes = try JSONDecoder().decode([String: String].self, from: Data(contentsOf: notesURL))
   let reference = try Reference(
     labels: extractLabels(Array(files.dropFirst())),
-    menu: extractMenu(catalog, storyboard: root.appendingPathComponent("MarkEditMac/Base.lproj/Main.storyboard"))
+    menu: extractMenu(
+      catalog,
+      storyboard: root.appendingPathComponent("MarkEditMac/Base.lproj/Main.storyboard"),
+      notes: notes
+    )
   )
 
   let encoder = JSONEncoder()
   encoder.outputFormatting = [.prettyPrinted, .sortedKeys, .withoutEscapingSlashes]
 
-  let output = try encoder.encode(reference) + Data([10])
-  try output.write(to: URL(fileURLWithPath: "reference.json"), options: .atomic)
+  // Foundation's pretty printer spreads empty comment lists over three lines.
+  let json = String(decoding: try encoder.encode(reference), as: UTF8.self)
+  let output = json.replacing(#/\[\n\s*\]/#, with: "[]") + "\n"
+  try output.write(toFile: "reference.json", atomically: true, encoding: .utf8)
   print("\(reference.labels.count) labels, \(reference.menu.count) menu paths")
 }
 

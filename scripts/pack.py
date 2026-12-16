@@ -38,8 +38,15 @@ def check_reference(reference):
     if not isinstance(reference.get("menu"), dict) or not reference["menu"]:
         raise ValueError("reference.json: expected a nonempty menu object")
 
+    for section in ("labels", "menu"):
+        for key, entry in reference[section].items():
+            comments = entry.get("comments") if isinstance(entry, dict) else None
+            if not isinstance(comments, list) or not all(isinstance(c, str) and c.strip() for c in comments):
+                raise ValueError(f"reference.json: {section} entry {key!r} needs a list of comments")
+
     owners = {}
-    for path, identifiers in reference["menu"].items():
+    for path, entry in reference["menu"].items():
+        identifiers = entry.get("ids")
         if not isinstance(identifiers, list) or not identifiers:
             raise ValueError(f"reference.json: {path!r} needs a nonempty list of menu IDs")
         for identifier in identifiers:
@@ -97,7 +104,7 @@ def compile_pack(language, source, reference):
                 check_label(key, value)
                 pack["labels"][key] = value
             else:
-                for identifier in reference["menu"][key]:
+                for identifier in reference["menu"][key]["ids"]:
                     pack["menu"][identifier] = value
 
     if not pack["labels"] and not pack["menu"]:

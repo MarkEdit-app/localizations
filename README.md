@@ -27,14 +27,38 @@ Use one UTF-8 JSON file per language in [translations/](translations/). The file
 }
 ```
 
-- **`labels`** maps exact English strings to translations. Look up each key in [reference.json](reference.json) for the developer's comments. A shared key has one translation for all its uses.
-- **`menu`** maps English menu paths to translated titles. Translate only the last component, never the path. `File > Open Recent` names both a command and its submenu; the compiler supplies both AppKit IDs. `[Update]` stands for the menu whose title changes with update status.
+- **`labels`** maps exact English strings to translations. A shared key has one translation for all its uses.
+- **`menu`** maps English menu paths to translated titles. Translate only the last component, never the path. `[Update]` stands for the menu whose title changes with update status.
 - Both objects are required. Partial translations are welcome: omit missing entries instead of copying English or using empty strings. MarkEdit falls back to a built-in language. Translate at least one entry.
 - Do not change keys, invent new ones, or add metadata. Case, punctuation and whitespace matter. The reference lists only the strings MarkEdit accepts. Some prompts, including installation and language recovery, intentionally use built-in translations.
 
+### Reading the reference
+
+Look up the same key in [reference.json](reference.json). Both sections use `comments` for translation guidance. Read all comments for a shared label. If a menu command has no comments, check its parent menu for context.
+
+```json
+{
+  "labels": {
+    "Normal": {
+      "comments": ["Normal line spacing", "Normal mode for window toolbar"]
+    }
+  },
+  "menu": {
+    "Format > List": {
+      "comments": ["Toggle a bulleted list. The toolbar's Toggle List label covers bullets, numbering and tasks."],
+      "ids": ["ANX-uP-CA4.title"]
+    }
+  }
+}
+```
+
+Only menu entries have `ids`. The compiler uses them to apply one translation to every matching storyboard object, such as the **Open Recent** command and its submenu. Neither `comments` nor `ids` belongs in a translation file.
+
 ## Working with a translation
 
-1. Read the relevant entries in [reference.json](reference.json) before editing. For example, `1 tab` refers to indentation, not a document tab. `Normal` describes both line spacing and toolbar mode. If two uses really need different wording, report the conflict in MarkEdit instead of inventing a second key.
+**Using an AI agent?** Have it read [AGENTS.md](AGENTS.md) before translating. A request like “Add German localization” should be enough to produce a complete translation, review it in context, and run the local checks.
+
+1. Read the [reference comments](#reading-the-reference) before translating. For example, `1 tab` refers to indentation, not a document tab. If two uses really need different wording, report the conflict in MarkEdit instead of inventing a second key.
 2. Edit only the target language file. Preserve the order of the reference and keep one translation per line. For standard commands such as **Open Recent** or **Minimize**, check the wording in a macOS app using the target language.
 3. Check related labels and menu titles together. `Bold` and `Format > Bold` usually need the same term. `Edit > Font > Bigger` and `View > Zoom In` are different actions. Quick Search placeholders are complete phrases, not fragments.
 4. [Validate and build the pack](#local-checks), then review the diff and try it in MarkEdit. A successful check verifies structure, not linguistic quality.
@@ -90,3 +114,5 @@ xcrun swift scripts/sync.swift ../MarkEdit
 ```
 
 The script reads the **Export Language Pack Keys** input list, extracts Swift strings and their comments with `xcstringstool`, and matches eligible English menu titles to the storyboard. Review changed meanings and paths, migrate renamed keys, and remove obsolete entries. Don't edit `reference.json` by hand.
+
+The script includes [curated menu notes](menu-notes.json) in `comments`. Add a note only when the path alone could mislead a translator. Explain what the command does, not how it is implemented. When a path changes, move its note to the new path. After editing notes, rerun the sync command and include the updated reference in the same PR. Comments never enter a pack.

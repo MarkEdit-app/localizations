@@ -2,16 +2,32 @@ import json
 import plistlib
 import unittest
 
-from pack import compile_pack, unique_keys
+from pack import REFERENCE, compile_pack, read_json, unique_keys
+
+
+class MenuNotesTests(unittest.TestCase):
+    def test_reference_includes_current_menu_notes(self):
+        menu = read_json(REFERENCE)["menu"]
+        notes = read_json(REFERENCE.with_name("menu-notes.json"))
+        self.assertIsInstance(notes, dict)
+        self.assertFalse(notes.keys() - menu.keys(), "Remove or rename notes for obsolete menu paths")
+        for path, entry in menu.items():
+            with self.subTest(path=path):
+                self.assertEqual(entry["comments"], [notes[path]] if path in notes else [])
 
 
 class PackTests(unittest.TestCase):
     reference = {
         "labels": {
-            "Bold": [], "title": [], "Item": [], "Column": [],
-            "JavaScript evaluation failed at line %d, column %d: %@": [],
+            "Bold": {"comments": ["Toolbar item to toggle bold"]},
+            "title": {"comments": []},
+            "Item": {"comments": []},
+            "Column": {"comments": []},
+            "JavaScript evaluation failed at line %d, column %d: %@": {"comments": []},
         },
-        "menu": {"File > Open Recent": ["item.title", "submenu.title"]},
+        "menu": {
+            "File > Open Recent": {"comments": ["Recent documents"], "ids": ["item.title", "submenu.title"]},
+        },
     }
 
     def test_partial_pack_expands_menu_paths(self):
@@ -26,19 +42,26 @@ class PackTests(unittest.TestCase):
             "submenu.title": "Ouvrir un élément récent",
         })
 
+    def test_reference_requires_structured_comments(self):
+        for entry in (["Old comment"], {}, {"comments": "text"}, {"comments": [" "]}, {"comments": [1]}):
+            reference = {**self.reference, "labels": {"Bold": entry}}
+            with self.subTest(entry=entry), self.assertRaisesRegex(ValueError, "comments"):
+                compile_pack("fr", {"labels": {"Bold": "Gras"}, "menu": {}}, reference)
+
     def test_duplicate_menu_ids(self):
         source = {"labels": {}, "menu": {"File": "Fichier", "Window": "Fenêtre"}}
         for menu in (
             {"File": ["a.title"], "Window": ["a.title"]},
             {"File": ["a.title", "a.title"], "Window": ["b.title"]},
         ):
+            entries = {path: {"comments": [], "ids": ids} for path, ids in menu.items()}
             with self.subTest(menu=menu), self.assertRaisesRegex(ValueError, "duplicate menu ID"):
-                compile_pack("fr", source, {"labels": {}, "menu": menu})
+                compile_pack("fr", source, {"labels": {}, "menu": entries})
 
     def test_partial_translation_still_checks_untranslated_menu_paths(self):
         source = {"labels": {"Bold": "Gras"}, "menu": {}}
         for ids in ([], "item.title", [None], [".title"], ["item.action"], ["item.title\n"]):
-            reference = {"labels": {"Bold": []}, "menu": {"File": ids}}
+            reference = {**self.reference, "menu": {"File": {"comments": [], "ids": ids}}}
             with self.subTest(ids=ids), self.assertRaisesRegex(ValueError, "menu ID"):
                 compile_pack("fr", source, reference)
 
