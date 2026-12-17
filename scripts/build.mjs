@@ -49,9 +49,9 @@ function buildLanguage(source) {
             <svg width="13" height="13" aria-hidden="true"><use href="#download-icon"/></svg>
             Download
           </a>
-          <a class="btn" href="https://github.com/MarkEdit-app/localizations/blob/main/${path}" aria-label="Source for ${englishName}">
+          <a class="btn" href="https://github.com/MarkEdit-app/localizations/blob/main/${path}" aria-label="View Source for ${englishName}">
             <svg width="13" height="13" aria-hidden="true"><use href="#link-icon"/></svg>
-            Source
+            View Source
           </a>
         </div>
       </article>`,
