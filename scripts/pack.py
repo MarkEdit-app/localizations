@@ -12,6 +12,9 @@ REFERENCE = Path(__file__).resolve().parents[1] / "reference.json"
 LANGUAGE = re.compile(r"[a-z]{2,3}(?:-[A-Za-z0-9]{2,8})*")
 MENU_ID = re.compile(r"[A-Za-z0-9][A-Za-z0-9_-]*\.title")
 TOKEN = re.compile(r"%(?:[1-9]\$)?[d@]|%")
+
+# XML forbids most control characters and normalizes carriage returns to newlines.
+UNSAFE_XML_TEXT = re.compile(r"[\x00-\x08\x0b-\x1f\ufffe\uffff]")
 SNIPPETS = {"title": "[]", "Column": "|", "Item": "|"}
 
 
@@ -98,6 +101,8 @@ def compile_pack(language, source, reference):
                 raise ValueError(f"unknown {section} key: {key!r}")
             if not isinstance(value, str) or not value.strip():
                 raise ValueError(f"{key!r}: supply a nonblank string or omit the key")
+            if match := UNSAFE_XML_TEXT.search(value):
+                raise ValueError(f"{key!r}: XML cannot preserve U+{ord(match.group()):04X}")
             if len(value.encode("utf-8")) > 8192:
                 print(f"warning: {key!r} exceeds 8 KiB", file=sys.stderr)
             if section == "labels":
@@ -107,12 +112,15 @@ def compile_pack(language, source, reference):
                 for identifier in reference["menu"][key]["ids"]:
                     pack["menu"][identifier] = value
 
+        # Keep metadata first and translation keys stable across source reordering.
+        pack[section] = dict(sorted(pack[section].items()))
+
     if not pack["labels"] and not pack["menu"]:
         raise ValueError("translate at least one label or menu title")
-    data = plistlib.dumps(pack, fmt=plistlib.FMT_BINARY)
+    data = plistlib.dumps(pack, fmt=plistlib.FMT_XML, sort_keys=False)
 
     if len(data) > 1_048_576:
-        print("warning: binary pack exceeds 1 MiB", file=sys.stderr)
+        print("warning: language pack exceeds 1 MiB", file=sys.stderr)
 
     return data
 

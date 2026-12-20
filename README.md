@@ -110,7 +110,9 @@ To build a language pack from the [French translation](translations/fr.json):
 python3 scripts/pack.py translations/fr.json -o French.markeditlang
 ```
 
-The binary property list contains `version` (integer `1`), `language`, `labels` and `menu`. The compiler converts menu paths to storyboard IDs. Generated packs are not committed.
+The `.markeditlang` file is a UTF-8 XML property list containing `version` (integer `1`), `language`, `labels` and `menu`. The compiler converts menu paths to storyboard IDs and sorts both translation tables for stable diffs.
+
+You can inspect or edit a local copy in a text editor. Change only the translated strings, preserve placeholders, and escape `&` as `&amp;` and `<` as `&lt;`. For contributions, edit the JSON source in [translations/](translations/), not the generated pack.
 
 ## Publishing
 

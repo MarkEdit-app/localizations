@@ -33,14 +33,31 @@ class PackTests(unittest.TestCase):
     def test_partial_pack_expands_menu_paths(self):
         source = {"labels": {"Bold": "Gras"}, "menu": {"File > Open Recent": "Ouvrir un élément récent"}}
         data = compile_pack("fr-CA", source, self.reference)
-        pack = plistlib.loads(data, fmt=plistlib.FMT_BINARY)
+        pack = plistlib.loads(data, fmt=plistlib.FMT_XML)
 
+        self.assertEqual(list(pack), ["version", "language", "labels", "menu"])
         self.assertEqual(pack["language"], "fr-CA")
         self.assertEqual(pack["labels"], source["labels"])
         self.assertEqual(pack["menu"], {
             "item.title": "Ouvrir un élément récent",
             "submenu.title": "Ouvrir un élément récent",
         })
+
+    def test_xml_preserves_text_and_is_stable_across_source_order(self):
+        labels = {"Item": "Élément", "Bold": "Gras & <fort>\n第二行"}
+        source = {"labels": labels, "menu": {"File > Open Recent": "A > B & C"}}
+        data = compile_pack("fr", source, self.reference)
+        pack = plistlib.loads(data, fmt=plistlib.FMT_XML)
+        self.assertEqual(pack["labels"], labels)
+        self.assertEqual(pack["menu"]["item.title"], "A > B & C")
+        source["labels"] = dict(reversed(labels.items()))
+        self.assertEqual(data, compile_pack("fr", source, self.reference))
+
+    def test_xml_rejects_characters_it_cannot_preserve(self):
+        for character in ("\x00", "\r", "\ufffe", "\uffff"):
+            source = {"labels": {}, "menu": {"File > Open Recent": f"A{character}B"}}
+            with self.subTest(character=character), self.assertRaisesRegex(ValueError, "File > Open Recent"):
+                compile_pack("fr", source, self.reference)
 
     def test_reference_requires_structured_comments(self):
         for entry in (["Old comment"], {}, {"comments": "text"}, {"comments": [" "]}, {"comments": [1]}):
