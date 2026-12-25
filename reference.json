@@ -100,6 +100,11 @@
         "Quick Search filter for granted files and folders"
       ]
     },
+    "Bring Window to Front" : {
+      "comments" : [
+        "Activate the window already showing the sidebar item"
+      ]
+    },
     "Cancel" : {
       "comments" : [
         "Button title, cancel an action"
@@ -298,6 +303,11 @@
     "Downloading%@" : {
       "comments" : [
         "Menu title format for the update download, the placeholder is an animated ellipsis"
+      ]
+    },
+    "Duplicate" : {
+      "comments" : [
+        "Duplicate the selected sidebar items"
       ]
     },
     "Edit Behavior:" : {
@@ -665,6 +675,11 @@
         "Quick Search filter for menu actions"
       ]
     },
+    "Move to Trash" : {
+      "comments" : [
+        "Move the selected sidebar items to the Trash"
+      ]
+    },
     "Navigation" : {
       "comments" : [
         "Extension group for navigation"
@@ -685,9 +700,19 @@
         "Menu item: create a new document"
       ]
     },
+    "New File" : {
+      "comments" : [
+        "Create a file in the sidebar"
+      ]
+    },
     "New Filename Extension:" : {
       "comments" : [
         "Filename extension for new files"
+      ]
+    },
+    "New Folder" : {
+      "comments" : [
+        "Create a folder in the sidebar"
       ]
     },
     "New Window Behavior:" : {
@@ -698,6 +723,11 @@
     "Next" : {
       "comments" : [
         "Button title, move to the next item"
+      ]
+    },
+    "No document selected." : {
+      "comments" : [
+        "Empty editor pane in a folder window"
       ]
     },
     "No editor for document “%@” found." : {
@@ -756,9 +786,19 @@
         "Menu item to open the extensions official website"
       ]
     },
+    "Open %@" : {
+      "comments" : [
+        "Open the selected application by filename"
+      ]
+    },
     "Open Document" : {
       "comments" : [
         "Menu item: open an existing document"
+      ]
+    },
+    "Open Externally" : {
+      "comments" : [
+        "Open a previewed file in its default application"
       ]
     },
     "Open Font Panel…" : {
@@ -769,6 +809,21 @@
     "Open Scripts Folder" : {
       "comments" : [
         "Menu item to reveal the extensions scripts folder"
+      ]
+    },
+    "Open in %@" : {
+      "comments" : [
+        "Open a previewed file in the named default application"
+      ]
+    },
+    "Open in New Tab" : {
+      "comments" : [
+        "Open a file or folder in its own tab"
+      ]
+    },
+    "Open in New Window" : {
+      "comments" : [
+        "Open a file or folder in its own window"
       ]
     },
     "Paragraphs" : {
@@ -1052,6 +1107,11 @@
         "Label for save panel accessory view"
       ]
     },
+    "Show in Finder" : {
+      "comments" : [
+        "Show the selected sidebar items in Finder"
+      ]
+    },
     "Show:" : {
       "comments" : [
         "Label for display options"
@@ -1085,6 +1145,11 @@
     "Suggest while typing" : {
       "comments" : [
         "Whether to suggest while typing"
+      ]
+    },
+    "Switch to Tab" : {
+      "comments" : [
+        "Select the tab already showing the sidebar item"
       ]
     },
     "System" : {
@@ -1366,6 +1431,11 @@
     "title" : {
       "comments" : [
         "Default title used for link insertion"
+      ]
+    },
+    "untitled folder" : {
+      "comments" : [
+        "Default name for a new folder"
       ]
     },
     "↑  %@ is ready" : {
