@@ -465,6 +465,21 @@
         "Open the theme catalog from the theme picker"
       ]
     },
+    "Go Back" : {
+      "comments" : [
+        "Go to the previous file in workspace history"
+      ]
+    },
+    "Go Back / Go Forward" : {
+      "comments" : [
+        "Toolbar group for workspace file navigation"
+      ]
+    },
+    "Go Forward" : {
+      "comments" : [
+        "Go to the next file in workspace history"
+      ]
+    },
     "Go to Line" : {
       "comments" : [
         "Placeholder text for goto line window"
